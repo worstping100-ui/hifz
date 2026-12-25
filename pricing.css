@@ -1,0 +1,117 @@
+/* ------------------------------------------------------------------------
+   Hifz pricing cards, shared by the landing page (index.html) and the
+   in-app plans view (app.js). Markup comes from pricing.js.
+   ------------------------------------------------------------------------ */
+
+.plans,
+.subscribe-view {
+  --pricing-display: -apple-system, BlinkMacSystemFont, "Inter", "IBM Plex Sans Arabic", "Segoe UI", sans-serif;
+  --pricing-body: -apple-system, BlinkMacSystemFont, "Inter", "IBM Plex Sans Arabic", "Segoe UI", sans-serif;
+  --pricing-line: var(--line, var(--rule));
+  --pricing-ink: var(--text);
+  --pricing-muted: var(--muted);
+  --pricing-gold: var(--gold);
+  --pricing-on-gold: var(--on-accent, var(--gold-ink));
+  --pricing-card-bg: linear-gradient(170deg, color-mix(in srgb, var(--text) 7%, var(--bg)), color-mix(in srgb, var(--text) 3%, var(--bg)) 70%);
+}
+
+.plans-head { text-align: center; max-width: 640px; margin: 0 auto 3rem; }
+.plans-head h2 { margin: 0 0 .75rem; font: 400 clamp(2.2rem, 5vw, 3.4rem)/1.2 var(--pricing-display); }
+.plans-head p { margin: 0; color: var(--pricing-muted); font-size: 1.1rem; line-height: 1.8; }
+
+.plan-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
+
+.plan-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 28px;
+  border: 1px solid var(--pricing-line);
+  border-radius: 16px;
+  background: var(--pricing-card-bg);
+  color: var(--pricing-ink);
+  font-family: var(--pricing-body);
+  text-align: start;
+}
+.plan-featured { border-color: var(--pricing-gold); box-shadow: 0 0 0 1px color-mix(in srgb, var(--pricing-gold) 22%, transparent); }
+
+.plan-badge { position: absolute; top: -14px; inset-inline-end: 24px; padding: 4px 14px; border-radius: 999px; background: var(--pricing-gold); color: var(--pricing-on-gold); font: 700 .82rem var(--pricing-body); }
+.plan-icon { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 12px; background: color-mix(in srgb, var(--text) 9%, var(--bg)); color: var(--pricing-gold); }
+.plan-icon svg { width: 26px; height: 26px; }
+
+.plan-card h3 { margin: 0; font: 400 1.9rem/1.3 var(--pricing-display); }
+.plan-desc { min-height: 2.9em; margin: 0; color: var(--pricing-muted); font-size: 1rem; line-height: 1.6; }
+
+.plan-price { display: flex; flex-wrap: nowrap; align-items: baseline; gap: 10px; white-space: nowrap; }
+.plan-price b { font: 400 3.3rem/1.15 var(--pricing-display); color: var(--pricing-ink); }
+.plan-price small { color: var(--pricing-muted); font: 500 1.05rem/1.4 var(--pricing-body); white-space: nowrap; }
+
+.plan-note { margin: 0; color: var(--pricing-gold); font-size: .95rem; font-weight: 500; line-height: 1.5; }
+
+.plan-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 1.5px solid transparent;
+  border-radius: 10px;
+  font: 600 1rem var(--pricing-body);
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .12s ease, border-color .12s ease, color .12s ease, opacity .12s ease;
+}
+.plan-btn.is-outline { background: transparent; border-color: var(--pricing-gold); color: var(--pricing-gold); }
+.plan-btn.is-outline:hover { background: color-mix(in srgb, var(--pricing-gold) 12%, transparent); }
+.plan-btn.is-solid { background: var(--pricing-gold); border-color: var(--pricing-gold); color: var(--pricing-on-gold); }
+.plan-btn.is-solid:hover { background: var(--gold-hover, var(--accent-strong, var(--pricing-gold))); border-color: var(--gold-hover, var(--accent-strong, var(--pricing-gold))); }
+.plan-btn:focus-visible { outline: 2px solid var(--pricing-gold); outline-offset: 2px; }
+.plan-btn[disabled] { opacity: .45; cursor: not-allowed; }
+
+.plan-select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 12px;
+  border: 1px solid var(--pricing-line);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--pricing-ink);
+  font: inherit;
+  font-size: 1rem;
+}
+.plan-select:focus-visible { outline: 2px solid var(--pricing-gold); outline-offset: 2px; }
+.plan-select:disabled { opacity: .6; }
+
+.plan-features { list-style: none; display: grid; gap: 12px; margin: 6px 0 0; padding: 18px 0 0; border-top: 1px solid var(--pricing-line); }
+.plan-features li { display: flex; align-items: center; gap: 10px; color: var(--pricing-ink); font-size: 1rem; line-height: 1.5; }
+.plan-features svg { flex: none; width: 18px; height: 18px; color: var(--pricing-gold); }
+
+.plans-note { margin: 40px 0 0; text-align: center; color: var(--pricing-muted); font-size: 1rem; }
+.plans-note a { color: var(--pricing-gold); display: inline-block; padding: 12px 10px; margin: -12px -10px; min-width: 44px; text-align: center; }
+
+/* Wide cards keep each highlight and feature on one line. */
+@media (min-width: 900px) {
+  .plan-note,
+  .plan-features li { white-space: nowrap; }
+}
+
+@media (max-width: 860px) {
+  .plan-grid { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; }
+  .plan-desc { min-height: 0; }
+}
+
+@media (max-width: 720px) {
+  .plans-head { margin-bottom: 2.2rem; }
+}
+
+/* Displayed numbers share the numeric font stack across every page. */
+.hifz-num,
+input[type="number"] {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "IBM Plex Sans Arabic", "Segoe UI", sans-serif !important;
+  font-weight: 700 !important;
+  font-variant-numeric: tabular-nums !important;
+}

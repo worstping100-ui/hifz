@@ -1,0 +1,714 @@
+[
+  {
+    "id": "eng-2020-2021",
+    "file": "_2021-2020 اللغة الإنجليزية.pdf",
+    "deckKey": "eng",
+    "deckId": "b9f7bbe1-efeb-4d5e-9b0f-59da5e164936",
+    "subject": "English",
+    "prefix": "g",
+    "year": "2020-2021",
+    "ocr": [
+      "en-US"
+    ]
+  },
+  {
+    "id": "stat-2012-2013",
+    "file": "الإحصاء 2013_2012.pdf",
+    "deckKey": "stat",
+    "deckId": "q8wvwthpcwz",
+    "subject": "إحصاء",
+    "prefix": "s",
+    "year": "2012-2013",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "stat-2014-2015",
+    "file": "الإحصاء 2015-2014.pdf",
+    "deckKey": "stat",
+    "deckId": "q8wvwthpcwz",
+    "subject": "إحصاء",
+    "prefix": "s",
+    "year": "2014-2015",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "stat-2015-2016",
+    "file": "الإحصاء 2016-2015.pdf",
+    "deckKey": "stat",
+    "deckId": "q8wvwthpcwz",
+    "subject": "إحصاء",
+    "prefix": "s",
+    "year": "2015-2016",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "stat-2018-2019",
+    "file": "الإحصاء 2018-2019.pdf",
+    "deckKey": "stat",
+    "deckId": "q8wvwthpcwz",
+    "subject": "إحصاء",
+    "prefix": "s",
+    "year": "2018-2019",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "stat-2018-2019-b",
+    "file": "الإحصاء 2019-2018.pdf",
+    "deckKey": "stat",
+    "deckId": "q8wvwthpcwz",
+    "subject": "إحصاء",
+    "prefix": "s",
+    "year": "2018-2019",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "stat-2020-2021",
+    "file": "الإحصاء 2020-2021.pdf",
+    "deckKey": "stat",
+    "deckId": "q8wvwthpcwz",
+    "subject": "إحصاء",
+    "prefix": "s",
+    "year": "2020-2021",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "stat-2021-2022",
+    "file": "الإحصاء 2022-2021.pdf",
+    "deckKey": "stat",
+    "deckId": "q8wvwthpcwz",
+    "subject": "إحصاء",
+    "prefix": "s",
+    "year": "2021-2022",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "bio-2014-2015",
+    "file": "الأحياء 2015-2014.pdf",
+    "deckKey": "bio",
+    "deckId": "d4d6c68c-f2ed-4d0a-b1b6-3a6f76849fc3",
+    "subject": "الأحياء",
+    "prefix": "b",
+    "year": "2014-2015",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "bio-2015-2016",
+    "file": "الأحياء 2016-2015.pdf",
+    "deckKey": "bio",
+    "deckId": "d4d6c68c-f2ed-4d0a-b1b6-3a6f76849fc3",
+    "subject": "الأحياء",
+    "prefix": "b",
+    "year": "2015-2016",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "bio-2018-2019",
+    "file": "الأحياء 2019-2018.pdf",
+    "deckKey": "bio",
+    "deckId": "d4d6c68c-f2ed-4d0a-b1b6-3a6f76849fc3",
+    "subject": "الأحياء",
+    "prefix": "b",
+    "year": "2018-2019",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "bio-2020-2021",
+    "file": "الأحياء 2021-2020.pdf",
+    "deckKey": "bio",
+    "deckId": "d4d6c68c-f2ed-4d0a-b1b6-3a6f76849fc3",
+    "subject": "الأحياء",
+    "prefix": "b",
+    "year": "2020-2021",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "bio-2021-2022",
+    "file": "الأحياء 2022-2021.pdf",
+    "deckKey": "bio",
+    "deckId": "d4d6c68c-f2ed-4d0a-b1b6-3a6f76849fc3",
+    "subject": "الأحياء",
+    "prefix": "b",
+    "year": "2021-2022",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "lit-2015-2016",
+    "file": "الأدب والنصوص 2015-2016.pdf",
+    "deckKey": "lit",
+    "deckId": "907276d6-be6a-4627-a288-7f38b1ac93ce",
+    "subject": "الأدب",
+    "prefix": "l",
+    "year": "2015-2016",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "lit-2016-2017",
+    "file": "الأدب والنصوص 2016-2017.pdf",
+    "deckKey": "lit",
+    "deckId": "907276d6-be6a-4627-a288-7f38b1ac93ce",
+    "subject": "الأدب",
+    "prefix": "l",
+    "year": "2016-2017",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "lit-2018-2019",
+    "file": "الأدب والنصوص 2018-2019.pdf",
+    "deckKey": "lit",
+    "deckId": "907276d6-be6a-4627-a288-7f38b1ac93ce",
+    "subject": "الأدب",
+    "prefix": "l",
+    "year": "2018-2019",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "lit-2020-2021",
+    "file": "الأدب والنصوص 2020-2021.pdf",
+    "deckKey": "lit",
+    "deckId": "907276d6-be6a-4627-a288-7f38b1ac93ce",
+    "subject": "الأدب",
+    "prefix": "l",
+    "year": "2020-2021",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "lit-2016-2017-b",
+    "file": "الأدب والنصوص والبلاغة والتعبير2016-2017.pdf",
+    "deckKey": "lit",
+    "deckId": "907276d6-be6a-4627-a288-7f38b1ac93ce",
+    "subject": "الأدب",
+    "prefix": "l",
+    "year": "2016-2017",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "hist-2016-2017",
+    "file": "التاريخ 2016-2017.pdf",
+    "deckKey": "hist",
+    "deckId": null,
+    "subject": "التاريخ",
+    "prefix": "h",
+    "year": "2016-2017",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "hist-2020-2021",
+    "file": "التاريخ 2020-2021.pdf",
+    "deckKey": "hist",
+    "deckId": null,
+    "subject": "التاريخ",
+    "prefix": "h",
+    "year": "2020-2021",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "hist-2021-2022",
+    "file": "التاريخ 2021-2022.pdf",
+    "deckKey": "hist",
+    "deckId": null,
+    "subject": "التاريخ",
+    "prefix": "h",
+    "year": "2021-2022",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "chem-2010-2011",
+    "file": "الكيمياء 2011-2010.pdf",
+    "deckKey": "chem",
+    "deckId": "365bb872-ac52-4c72-86f4-bbc476730254",
+    "subject": "الكيمياء",
+    "prefix": "c",
+    "year": "2010-2011",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "chem-2011-2012",
+    "file": "الكيمياء 2012-2011.pdf",
+    "deckKey": "chem",
+    "deckId": "365bb872-ac52-4c72-86f4-bbc476730254",
+    "subject": "الكيمياء",
+    "prefix": "c",
+    "year": "2011-2012",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "chem-2013-2014",
+    "file": "الكيمياء 2014-2013.pdf",
+    "deckKey": "chem",
+    "deckId": "365bb872-ac52-4c72-86f4-bbc476730254",
+    "subject": "الكيمياء",
+    "prefix": "c",
+    "year": "2013-2014",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "chem-2014-2015",
+    "file": "الكيمياء 2015-2014.pdf",
+    "deckKey": "chem",
+    "deckId": "365bb872-ac52-4c72-86f4-bbc476730254",
+    "subject": "الكيمياء",
+    "prefix": "c",
+    "year": "2014-2015",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "chem-2018-2019",
+    "file": "الكيمياء 2019-2018.pdf",
+    "deckKey": "chem",
+    "deckId": "365bb872-ac52-4c72-86f4-bbc476730254",
+    "subject": "الكيمياء",
+    "prefix": "c",
+    "year": "2018-2019",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "chem-2020-2021",
+    "file": "الكيمياء 2021-2020.pdf",
+    "deckKey": "chem",
+    "deckId": "365bb872-ac52-4c72-86f4-bbc476730254",
+    "subject": "الكيمياء",
+    "prefix": "c",
+    "year": "2020-2021",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "chem-2012-2013",
+    "file": "الكيمياء2013-2012.pdf",
+    "deckKey": "chem",
+    "deckId": "365bb872-ac52-4c72-86f4-bbc476730254",
+    "subject": "الكيمياء",
+    "prefix": "c",
+    "year": "2012-2013",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "eng-2021-2022",
+    "file": "اللغة الإنجليزية 2021-2022.pdf",
+    "deckKey": "eng",
+    "deckId": "b9f7bbe1-efeb-4d5e-9b0f-59da5e164936",
+    "subject": "English",
+    "prefix": "g",
+    "year": "2021-2022",
+    "ocr": [
+      "en-US"
+    ]
+  },
+  {
+    "id": "eng-2023-2024",
+    "file": "IMG_5449.jpg–IMG_5455.jpg",
+    "deckKey": "eng",
+    "deckId": "b9f7bbe1-efeb-4d5e-9b0f-59da5e164936",
+    "subject": "English",
+    "prefix": "g",
+    "year": "2023-2024",
+    "ocr": [
+      "en-US"
+    ]
+  },
+  {
+    "id": "ar-2015-2016",
+    "file": "النحو والصرف والإملاء 2015-2016.pdf",
+    "deckKey": "ar",
+    "deckId": "e440cb41-74b2-4ce0-b811-9b515134ca98",
+    "subject": "اللغة العربية",
+    "prefix": "a",
+    "year": "2015-2016",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "ar-2016-2017",
+    "file": "النحو والصرف والإملاء 2016-2017.pdf",
+    "deckKey": "ar",
+    "deckId": "e440cb41-74b2-4ce0-b811-9b515134ca98",
+    "subject": "اللغة العربية",
+    "prefix": "a",
+    "year": "2016-2017",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "ar-2017-2018",
+    "file": "النحو والصرف والإملاء 2017-2018.pdf",
+    "deckKey": "ar",
+    "deckId": "e440cb41-74b2-4ce0-b811-9b515134ca98",
+    "subject": "اللغة العربية",
+    "prefix": "a",
+    "year": "2017-2018",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "ar-2018-2019",
+    "file": "النحو والصرف والإملاء 2018-2019.pdf",
+    "deckKey": "ar",
+    "deckId": "e440cb41-74b2-4ce0-b811-9b515134ca98",
+    "subject": "اللغة العربية",
+    "prefix": "a",
+    "year": "2018-2019",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "ar-2020-2021",
+    "file": "النحو والصرف والإملاء 2020-2021.pdf",
+    "deckKey": "ar",
+    "deckId": "e440cb41-74b2-4ce0-b811-9b515134ca98",
+    "subject": "اللغة العربية",
+    "prefix": "a",
+    "year": "2020-2021",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "ar-2021-2022",
+    "file": "النحو والصرف والإملاء 2021-2022.pdf",
+    "deckKey": "ar",
+    "deckId": "e440cb41-74b2-4ce0-b811-9b515134ca98",
+    "subject": "اللغة العربية",
+    "prefix": "a",
+    "year": "2021-2022",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "it-2016-2017",
+    "file": "تقنية المعلومات 2016-2017.pdf",
+    "deckKey": "it",
+    "deckId": "jpn4ly6bdr5",
+    "subject": "تقنية المعلومات",
+    "prefix": "t",
+    "year": "2016-2017",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "it-2018-2019",
+    "file": "تقنية المعلومات 2018-2019.pdf",
+    "deckKey": "it",
+    "deckId": "jpn4ly6bdr5",
+    "subject": "تقنية المعلومات",
+    "prefix": "t",
+    "year": "2018-2019",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "it-2020-2021",
+    "file": "تقنية المعلومات 2020-2021.pdf",
+    "deckKey": "it",
+    "deckId": "jpn4ly6bdr5",
+    "subject": "تقنية المعلومات",
+    "prefix": "t",
+    "year": "2020-2021",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "it-2020-2021-b",
+    "file": "تقنية المعلومات 2021-2020.pdf",
+    "deckKey": "it",
+    "deckId": "jpn4ly6bdr5",
+    "subject": "تقنية المعلومات",
+    "prefix": "t",
+    "year": "2020-2021",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "it-2021-2022",
+    "file": "تقنية المعلومات 2021-2022.pdf",
+    "deckKey": "it",
+    "deckId": "jpn4ly6bdr5",
+    "subject": "تقنية المعلومات",
+    "prefix": "t",
+    "year": "2021-2022",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "it-2021-2022-b",
+    "file": "تقنية المعلومات 2021-2022(1).pdf",
+    "deckKey": "it",
+    "deckId": "jpn4ly6bdr5",
+    "subject": "تقنية المعلومات",
+    "prefix": "t",
+    "year": "2021-2022",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "it-2018-2019-b",
+    "file": "تقنية المعلومات2019-2018.pdf",
+    "deckKey": "it",
+    "deckId": "jpn4ly6bdr5",
+    "subject": "تقنية المعلومات",
+    "prefix": "t",
+    "year": "2018-2019",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "it-2014-2015",
+    "file": "تقنية معلومات 2015-2014 (1).pdf",
+    "deckKey": "it",
+    "deckId": "jpn4ly6bdr5",
+    "subject": "تقنية المعلومات",
+    "prefix": "t",
+    "year": "2014-2015",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "math-2015-2016",
+    "file": "رياضيات 2015-2016.pdf",
+    "deckKey": "math",
+    "deckId": "i4z0kpspftf",
+    "subject": "رياضيات",
+    "prefix": "m",
+    "year": "2015-2016",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "math-2018-2019",
+    "file": "رياضيات 2019-2018.pdf",
+    "deckKey": "math",
+    "deckId": "i4z0kpspftf",
+    "subject": "رياضيات",
+    "prefix": "m",
+    "year": "2018-2019",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "math-2014-2015",
+    "file": "رياضيات2014-2015.pdf",
+    "deckKey": "math",
+    "deckId": "i4z0kpspftf",
+    "subject": "رياضيات",
+    "prefix": "m",
+    "year": "2014-2015",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "phy-2018-2019",
+    "file": "فيزياء 2019-2018.pdf",
+    "deckKey": "phy",
+    "deckId": "qs98rxbqz8q",
+    "subject": "فيزياء",
+    "prefix": "p",
+    "year": "2018-2019",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "phy-2021-2022",
+    "file": "فيزياء 2022-2021.pdf",
+    "deckKey": "phy",
+    "deckId": "qs98rxbqz8q",
+    "subject": "فيزياء",
+    "prefix": "p",
+    "year": "2021-2022",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "phy-2014-2015",
+    "file": "فيزياء2015-2014.pdf",
+    "deckKey": "phy",
+    "deckId": "qs98rxbqz8q",
+    "subject": "فيزياء",
+    "prefix": "p",
+    "year": "2014-2015",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "mech-2018-2019",
+    "file": "ميكانيكا 2019-2018 (1).pdf",
+    "deckKey": "mech",
+    "deckId": "joo2gmcpqgn",
+    "subject": "فيزياء",
+    "prefix": "k",
+    "year": "2018-2019",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "mech-2020-2021",
+    "file": "ميكانيكا 2021-2020.pdf",
+    "deckKey": "mech",
+    "deckId": "joo2gmcpqgn",
+    "subject": "فيزياء",
+    "prefix": "k",
+    "year": "2020-2021",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "mech-2014-2015",
+    "file": "ميكانيكا2015-2014.pdf",
+    "deckKey": "mech",
+    "deckId": "joo2gmcpqgn",
+    "subject": "فيزياء",
+    "prefix": "k",
+    "year": "2014-2015",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "mech-2015-2016",
+    "file": "ميكانيكا2016-2015.pdf",
+    "deckKey": "mech",
+    "deckId": "joo2gmcpqgn",
+    "subject": "فيزياء",
+    "prefix": "k",
+    "year": "2015-2016",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  },
+  {
+    "id": "mech-2021-2022",
+    "file": "ميكانيكا2022-2021.pdf",
+    "deckKey": "mech",
+    "deckId": "joo2gmcpqgn",
+    "subject": "فيزياء",
+    "prefix": "k",
+    "year": "2021-2022",
+    "ocr": [
+      "ar-SA",
+      "en-US"
+    ]
+  }
+]

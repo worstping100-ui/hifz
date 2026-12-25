@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Hifz</title>
+<meta name="description" content="Hifz is an online flashcard library for serious study. Your decks stay on the server, and only you can export them." />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f4ef" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b0d1a" />
+<meta name="color-scheme" content="dark light" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&amp;family=Inter:wght@400;600;700&amp;display=swap" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="feedback.css" />
+<link rel="stylesheet" href="apple.css" />
+<link rel="stylesheet" href="pricing.css" />
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="star" viewBox="0 0 24 24"><path d="M12 0c.8 6.7 4.8 10.7 12 12-7.2 1.3-11.2 5.3-12 12-.8-6.7-4.8-10.7-12-12C7.2 10.7 11.2 6.7 12 0z"/></symbol></svg>
+
+<div class="sky" id="sky" aria-hidden="true"></div>
+<div class="clouds" aria-hidden="true"><div class="fog f1"></div><div class="fog f2"></div><div class="fog f3"></div></div>
+<b class="comet" id="comet" aria-hidden="true"></b>
+
+<svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><path id="hifz-star-point" d="M0 -50C4 -12 12 -4 50 0C12 4 4 12 0 50C-4 12 -12 4 -50 0C-12 -4 -4 -12 0 -50Z"/></defs></svg>
+
+<div class="wrap">
+<header class="topbar preview-topbar">
+  <div class="topbar-inner">
+  <div class="topbar-side topbar-account">
+    <div id="account-menu" class="account-menu">
+      <button class="account-btn" type="button" id="account-btn" data-action="account-menu"
+        aria-haspopup="menu" aria-expanded="false" aria-controls="account-dropdown"
+        aria-label="Account and settings" data-i18n-aria="Account and settings">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-4 3.2-6 7-6s6.2 2 7 6"/></svg>
+        <span id="account-btn-label" data-i18n="Account">Account</span>
+        <svg class="account-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m7 9 5 5 5-5"/></svg>
+      </button>
+      <div id="account-dropdown" class="account-dropdown" role="menu" aria-label="Account and settings" data-i18n-aria="Account and settings" hidden>
+        <p class="account-summary" id="account-summary" hidden></p>
+        <button type="button" role="menuitem" data-action="settings"><span data-i18n="Settings">Settings</span><span aria-hidden="true">›</span></button>
+        <button type="button" role="menuitem" data-action="set-lang" data-lang="en"><span>English</span><span class="menu-check" data-lang-check="en" aria-hidden="true"></span></button>
+        <button type="button" role="menuitem" data-action="set-lang" data-lang="ar"><span lang="ar">العربية</span><span class="menu-check" data-lang-check="ar" aria-hidden="true"></span></button>
+        <a href="index.html" role="menuitem"><span data-i18n="Landing page">Landing page</span><span aria-hidden="true">↗</span></a>
+        <button type="button" role="menuitem" data-action="account" data-account-only hidden><span data-i18n="Account details">Account details</span><span aria-hidden="true">›</span></button>
+        <button type="button" role="menuitem" data-action="toggle-role" data-account-only hidden><span id="role-menu-label">Switch to teacher</span><span aria-hidden="true">›</span></button>
+        <button type="button" role="menuitem" data-action="sign-in" data-signed-out><span data-i18n="Sign in">Sign in</span><span aria-hidden="true">›</span></button>
+        <button type="button" role="menuitem" data-action="sign-up" data-signed-out><span data-i18n="Create account">Create account</span><span aria-hidden="true">›</span></button>
+        <button type="button" role="menuitem" data-action="sign-out" data-account-only hidden><span data-i18n="Sign out">Sign out</span><span aria-hidden="true">›</span></button>
+      </div>
+    </div>
+    <div class="track-switch" id="track-switch" role="radiogroup" aria-label="Study track" data-i18n-aria="Study track">
+      <button class="track-btn on" type="button" role="radio" aria-checked="true" data-action="set-track" data-track="science" data-i18n="Science">علمي</button>
+      <button class="track-btn" type="button" role="radio" aria-checked="false" data-action="set-track" data-track="literary" data-i18n="Literary">أدبي</button>
+    </div>
+    <button class="theme-toggle" id="theme-btn" type="button" data-action="cycle-theme" aria-label="Switch theme" data-i18n-aria="Switch theme" title="Switch theme" data-i18n-title="Switch theme">
+      <svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+  <div class="brand-cluster">
+    <button class="brand" type="button" data-action="home" data-i18n-aria="Hifz home" aria-label="Hifz home">
+      <span class="brand-ar" lang="ar" dir="rtl" aria-hidden="true">حفظ</span>
+      <span class="brand-name">Hifz</span>
+    </button>
+    <button class="streak-pill" id="streak-pill" type="button" data-action="streak" hidden
+      aria-label="Your study streak" data-i18n-aria="Your study streak"
+      title="Your study streak" data-i18n-title="Your study streak">
+      <svg class="streak-mark" viewBox="-52 -52 104 104" aria-hidden="true"><use href="#hifz-star-point" fill="none" stroke="currentColor" stroke-width="6" /></svg>
+      <span id="streak-pill-count">0</span>
+    </button>
+  </div>
+  <div class="topbar-side topbar-review">
+    <button class="due-btn" id="due-btn" type="button" data-action="study-all-due" aria-label="Review due cards" data-i18n-aria="Review due cards">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><span class="due-label" data-i18n="Review due">Review due</span><b id="due-btn-count">0</b>
+    </button>
+  </div>
+  </div>
+</header>
+
+<main id="app" class="app" aria-live="polite"></main>
+
+<footer class="footer">
+  <span id="footer-note">Sign in to load your decks from the server.</span>
+</footer>
+
+<!-- Primary destinations. The same data-action names the app already routes. -->
+<nav class="mobile-nav tabbar" aria-label="Main">
+  <button class="tab-btn" type="button" data-action="mobile-today" aria-label="Home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="12" height="15" rx="2.5"/><path d="M8 3.5h10.5A2.5 2.5 0 0 1 21 6v11"/><path d="M7 11h5M7 15h5"/></svg>
+    <span data-i18n="Home">Home</span>
+  </button>
+  <button class="tab-btn" type="button" data-action="mobile-streak" aria-label="Streak">
+    <svg viewBox="-52 -52 104 104" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" aria-hidden="true"><use href="#hifz-star-point"/></svg>
+    <span data-i18n="Streak">Streak</span>
+  </button>
+  <button class="tab-btn" type="button" data-action="settings" aria-label="Settings">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06A1.7 1.7 0 0 0 15 19.4a1.7 1.7 0 0 0-1 1.55V21a2 2 0 1 1-4 0v-.09A1.7 1.7 0 0 0 9 19.4a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.55-1H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.09A1.7 1.7 0 0 0 15 4.6a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9c.2.62.76 1.05 1.42 1.05H21a2 2 0 1 1 0 4h-.09A1.7 1.7 0 0 0 19.4 15z"/></svg>
+    <span data-i18n="Settings">Settings</span>
+  </button>
+</nav>
+
+<!-- Backup / Import read and write only this preview server's store. -->
+<input type="file" id="import-file" accept=".json,application/json" hidden />
+
+<!-- add / edit a single card -->
+<dialog id="card-dialog" class="dialog">
+  <form id="card-form" class="dialog-form">
+    <h2 id="card-dialog-title">Add card</h2>
+
+    <div class="field">
+      <span data-i18n="Card type">Card type</span>
+      <div class="seg" role="radiogroup" aria-label="Card type" data-i18n-aria="Card type">
+        <button class="seg-btn" type="button" role="radio" data-action="card-type" data-type="basic" data-i18n="Question &amp; answer">Question &amp; answer</button>
+        <button class="seg-btn" type="button" role="radio" data-action="card-type" data-type="tf" data-i18n="True / false">True / false</button>
+        <button class="seg-btn" type="button" role="radio" data-action="card-type" data-type="mcq" data-i18n="Multiple choice">Multiple choice</button>
+        <button class="seg-btn" type="button" role="radio" data-action="card-type" data-type="match" data-i18n="Connect phrases">Connect phrases</button>
+      </div>
+    </div>
+
+    <label class="field">
+      <span><span data-i18n="Folder">Folder</span> <span class="optional" data-i18n="optional">optional</span></span>
+      <input id="card-section" type="text" list="card-section-options" placeholder="e.g. English Book 1" data-i18n-placeholder="e.g. English Book 1" autocomplete="off" />
+      <datalist id="card-section-options"></datalist>
+      <span class="field-hint" data-i18n="Put this card in a folder such as a book or unit. Type a new name to create a folder.">Put this card in a folder such as a book or unit. Type a new name to create a folder.</span>
+    </label>
+
+    <label class="check" id="card-exam-field">
+      <input type="checkbox" id="card-exam" />
+      <span data-i18n="Last year’s exam question">Last year’s exam question</span>
+    </label>
+
+    <!-- question & answer (optionally: name N things) -->
+    <div data-type-panel="basic">
+      <label class="field">
+        <span data-i18n="Question">Question</span>
+        <textarea id="card-q" rows="3" placeholder="What should the student be asked?" data-i18n-placeholder="What should the student be asked?"></textarea>
+      </label>
+      <label class="check list-toggle">
+        <input type="checkbox" id="card-list-mode" />
+        <span data-i18n="This is a list question — the student names several things">This is a list question &mdash; the student names several things</span>
+      </label>
+      <label class="field" id="card-a-field">
+        <span data-i18n="Answer">Answer</span>
+        <textarea id="card-a" rows="3" placeholder="The correct answer" data-i18n-placeholder="The correct answer"></textarea>
+      </label>
+      <div id="card-list-fields" hidden>
+        <label class="field">
+          <span><span data-i18n="Expected items">Expected items</span> <span class="optional" data-i18n="one per line">one per line</span></span>
+          <textarea id="card-items" rows="6" placeholder="mitochondria&#10;ribosomes&#10;Golgi apparatus&#10;endoplasmic reticulum&#10;lysosomes"></textarea>
+        </label>
+        <label class="field">
+          <span><span data-i18n="How many must they name?">How many must they name?</span> <span class="optional" data-i18n="blank = all of them">blank = all of them</span></span>
+          <input id="card-required" type="text" inputmode="numeric" placeholder="all" data-i18n-placeholder="all" />
+        </label>
+        <p class="field-hint" data-i18n-html="Accepted alternatives go on the same line: mitochondria | mitochondrion">Accepted alternatives go on the same line: <code>mitochondria | mitochondrion</code></p>
+      </div>
+      <div class="field">
+        <span><span data-i18n="Difficulty">Difficulty</span> <span class="optional" data-i18n="optional">optional</span></span>
+        <div class="seg" role="radiogroup" aria-label="Difficulty" data-i18n-aria="Difficulty">
+          <button class="seg-btn" type="button" role="radio" data-action="card-level" data-level="" data-i18n="Not set">Not set</button>
+          <button class="seg-btn" type="button" role="radio" data-action="card-level" data-level="easy" data-i18n="Easy">Easy</button>
+          <button class="seg-btn" type="button" role="radio" data-action="card-level" data-level="mid" data-i18n="Mid">Mid</button>
+          <button class="seg-btn" type="button" role="radio" data-action="card-level" data-level="hard" data-i18n="Hard">Hard</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- true / false -->
+    <div data-type-panel="tf" hidden>
+      <label class="field">
+        <span data-i18n="Statement">Statement</span>
+        <textarea id="card-tf-q" rows="3" placeholder="e.g. Mitochondria are the site of protein synthesis." data-i18n-placeholder="e.g. Mitochondria are the site of protein synthesis."></textarea>
+      </label>
+      <div class="field">
+        <span data-i18n="Is the statement true or false?">Is the statement true or false?</span>
+        <div class="seg">
+          <button class="seg-btn" type="button" data-action="tf-answer" data-value="true" data-i18n="True">True</button>
+          <button class="seg-btn" type="button" data-action="tf-answer" data-value="false" data-i18n="False">False</button>
+        </div>
+      </div>
+      <label class="field">
+        <span><span data-i18n="Explanation">Explanation</span> <span class="optional" data-i18n="optional">optional</span></span>
+        <textarea id="card-tf-why" rows="2" placeholder="Shown after answering. Say why the statement is false." data-i18n-placeholder="Shown after answering. Say why the statement is false."></textarea>
+      </label>
+    </div>
+
+    <!-- multiple choice -->
+    <div data-type-panel="mcq" hidden>
+      <label class="field">
+        <span data-i18n="Question">Question</span>
+        <textarea id="card-mcq-q" rows="2" placeholder="What should the student be asked?" data-i18n-placeholder="What should the student be asked?"></textarea>
+      </label>
+      <div class="field">
+        <span><span data-i18n="Answer choices">Answer choices</span> <span class="optional" data-i18n="tap the circle to mark the right one">tap the circle to mark the right one</span></span>
+        <div class="choices-editor">
+          <div class="choice-row"><button class="choice-pick" type="button" data-action="mcq-correct" data-slot="0" title="Mark as the correct answer" aria-label="Mark choice 1 as correct" data-i18n-title="Mark as the correct answer" data-i18n-aria="Mark choice 1 as correct"></button><input id="card-mcq-c0" type="text" placeholder="Choice 1" data-i18n-placeholder="Choice 1" autocomplete="off" /></div>
+          <div class="choice-row"><button class="choice-pick" type="button" data-action="mcq-correct" data-slot="1" title="Mark as the correct answer" aria-label="Mark choice 2 as correct" data-i18n-title="Mark as the correct answer" data-i18n-aria="Mark choice 2 as correct"></button><input id="card-mcq-c1" type="text" placeholder="Choice 2" data-i18n-placeholder="Choice 2" autocomplete="off" /></div>
+          <div class="choice-row"><button class="choice-pick" type="button" data-action="mcq-correct" data-slot="2" title="Mark as the correct answer" aria-label="Mark choice 3 as correct" data-i18n-title="Mark as the correct answer" data-i18n-aria="Mark choice 3 as correct"></button><input id="card-mcq-c2" type="text" placeholder="Choice 3" data-i18n-placeholder="Choice 3" autocomplete="off" /></div>
+          <div class="choice-row"><button class="choice-pick" type="button" data-action="mcq-correct" data-slot="3" title="Mark as the correct answer" aria-label="Mark choice 4 as correct" data-i18n-title="Mark as the correct answer" data-i18n-aria="Mark choice 4 as correct"></button><input id="card-mcq-c3" type="text" placeholder="Choice 4" data-i18n-placeholder="Choice 4" autocomplete="off" /></div>
+        </div>
+      </div>
+      <label class="field">
+        <span><span data-i18n="Explanation">Explanation</span> <span class="optional" data-i18n="optional">optional</span></span>
+        <textarea id="card-mcq-why" rows="2" placeholder="Shown after answering." data-i18n-placeholder="Shown after answering."></textarea>
+      </label>
+    </div>
+
+    <!-- connect the phrases -->
+    <div data-type-panel="match" hidden>
+      <label class="field">
+        <span data-i18n="Question (optional)">Question (optional)</span>
+        <textarea id="card-match-q" rows="2" placeholder="e.g. Match each term with its meaning" data-i18n-placeholder="e.g. Match each term with its meaning"></textarea>
+      </label>
+      <div class="field">
+        <span><span data-i18n="Pairs of phrases">Pairs of phrases</span> <span class="optional" data-i18n="left → right">left → right</span></span>
+        <div id="card-match-pairs" class="match-pairs-editor"></div>
+        <button class="btn btn-sm" type="button" data-action="match-add-pair" data-i18n="+ Add pair">+ Add pair</button>
+        <p class="field-hint" data-i18n="Each phrase can be used once. Blank rows are ignored.">Each phrase can be used once. Blank rows are ignored.</p>
+      </div>
+      <label class="field">
+        <span><span data-i18n="Explanation">Explanation</span> <span class="optional" data-i18n="optional">optional</span></span>
+        <textarea id="card-match-why" rows="2" placeholder="Shown after answering." data-i18n-placeholder="Shown after answering."></textarea>
+      </label>
+      <div class="field">
+        <span><span data-i18n="Difficulty">Difficulty</span> <span class="optional" data-i18n="optional">optional</span></span>
+        <div class="seg" role="radiogroup" aria-label="Difficulty" data-i18n-aria="Difficulty">
+          <button class="seg-btn" type="button" role="radio" data-action="card-level" data-level="" data-i18n="Not set">Not set</button>
+          <button class="seg-btn" type="button" role="radio" data-action="card-level" data-level="easy" data-i18n="Easy">Easy</button>
+          <button class="seg-btn" type="button" role="radio" data-action="card-level" data-level="mid" data-i18n="Mid">Mid</button>
+          <button class="seg-btn" type="button" role="radio" data-action="card-level" data-level="hard" data-i18n="Hard">Hard</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- image (shared across all card types) -->
+    <div class="field card-img-field">
+      <span><span data-i18n="Image">Image</span> <span class="optional" data-i18n="optional">optional</span></span>
+      <div class="card-img-controls">
+        <button class="btn btn-sm" type="button" data-action="card-img-pick" data-i18n="Add image">Add image</button>
+        <div class="card-img-url-wrap">
+          <input id="card-img-url-input" type="text" placeholder="or paste a URL" data-i18n-placeholder="or paste a URL" autocomplete="off" />
+          <button class="btn btn-sm" type="button" data-action="card-img-url" data-i18n="Upload">OK</button>
+        </div>
+      </div>
+      <div id="card-img-preview" class="card-img-preview" hidden>
+        <button id="card-img-remove" class="btn btn-sm btn-danger" type="button" data-action="card-img-remove" data-i18n="Remove image" hidden>Remove image</button>
+      </div>
+      <span id="card-img-status" class="card-img-status" hidden></span>
+      <input type="file" id="card-img-file" accept="image/*" hidden />
+    </div>
+
+    <p class="dialog-error" id="card-error" hidden></p>
+    <div class="dialog-actions">
+      <button class="btn btn-ghost" type="button" data-action="close-card-dialog" data-i18n="Cancel">Cancel</button>
+      <button class="btn btn-primary" type="submit" data-i18n="Save card">Save card</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- deck details: name + the metadata that travels with an exported pack -->
+<dialog id="deck-dialog" class="dialog">
+  <form id="deck-form" class="dialog-form">
+    <h2 id="deck-dialog-title">New deck</h2>
+    <label class="field">
+      <span data-i18n="Deck name">Deck name</span>
+      <input id="deck-name" type="text" placeholder="e.g. Biology · Chapter 4" data-i18n-placeholder="e.g. Biology · Chapter 4" autocomplete="off" />
+    </label>
+    <div class="field-row">
+      <label class="field">
+        <span><span data-i18n="Subject">Subject</span> <span class="optional" data-i18n="optional">optional</span></span>
+        <input id="deck-subject" type="text" placeholder="Biology" data-i18n-placeholder="Biology" autocomplete="off" />
+      </label>
+      <label class="field">
+        <span><span data-i18n="Author">Author</span> <span class="optional" data-i18n="optional">optional</span></span>
+        <input id="deck-author" type="text" placeholder="Your name" data-i18n-placeholder="Your name" autocomplete="off" />
+      </label>
+    </div>
+    <div class="field">
+      <span id="deck-track-label" data-i18n="Study track">المسار</span>
+      <div class="seg" id="deck-track" role="radiogroup" aria-labelledby="deck-track-label">
+        <button class="seg-btn" type="button" role="radio" data-action="deck-track" data-track="science" aria-checked="false" data-i18n="Science">علمي</button>
+        <button class="seg-btn" type="button" role="radio" data-action="deck-track" data-track="literary" aria-checked="false" data-i18n="Literary">أدبي</button>
+        <button class="seg-btn on" type="button" role="radio" data-action="deck-track" data-track="both" aria-checked="true" data-i18n="Both">الاثنين</button>
+      </div>
+    </div>
+    <label class="field">
+      <span><span data-i18n="Description">Description</span> <span class="optional" data-i18n="optional">optional</span></span>
+      <textarea id="deck-desc" rows="2" placeholder="What this deck covers. Shown to buyers before they import." data-i18n-placeholder="What this deck covers. Shown to buyers before they import."></textarea>
+    </label>
+    <label class="field">
+      <span><span data-i18n="Folders">Folders</span> <span class="optional" data-i18n="one per line">one per line</span></span>
+      <textarea id="deck-sections" rows="3" placeholder="English Book 1&#10;English Book 2"></textarea>
+      <span class="field-hint" data-i18n="Each line is a folder in the deck. Put cards in a folder while adding them. Removing a line here clears that folder from its cards; the cards themselves stay.">Each line is a folder in the deck. Put cards in a folder while adding them. Removing a line here clears that folder from its cards; the cards themselves stay.</span>
+    </label>
+    <div class="field-row">
+      <label class="field">
+        <span data-i18n="Version">Version</span>
+        <input id="deck-version" type="text" inputmode="numeric" value="1" placeholder="1" />
+      </label>
+      <label class="field">
+        <span><span data-i18n="Price">Price</span> <span class="optional" data-i18n="optional">optional</span></span>
+        <input id="deck-price" type="text" placeholder="e.g. 3.00" data-i18n-placeholder="e.g. 3.00" autocomplete="off" />
+      </label>
+    </div>
+    <label class="field">
+      <span><span data-i18n="What&rsquo;s new in this version">What&rsquo;s new in this version</span> <span class="optional" data-i18n="optional">optional</span></span>
+      <textarea id="deck-changes" rows="2" placeholder="Added 12 exam-style questions on photosynthesis. Fixed a wrong date in card 4." data-i18n-placeholder="Added 12 exam-style questions on photosynthesis. Fixed a wrong date in card 4."></textarea>
+    </label>
+    <p class="dialog-error" id="deck-error" hidden></p>
+    <div class="dialog-actions">
+      <button class="btn btn-ghost" type="button" data-action="close-deck-dialog" data-i18n="Cancel">Cancel</button>
+      <button class="btn btn-primary" type="submit" data-i18n="Save">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- sign in / create account -->
+<dialog id="auth-dialog" class="dialog">
+  <form id="auth-form" class="dialog-form">
+    <h2 id="auth-title" data-i18n="Sign in">Sign in</h2>
+    <label class="field">
+      <span data-i18n="Email">Email</span>
+      <input id="auth-email" type="email" autocomplete="email" placeholder="you@example.com" required />
+    </label>
+    <label class="field">
+      <span data-i18n="Password">Password</span>
+      <input id="auth-password" type="password" autocomplete="current-password" placeholder="At least 8 characters" data-i18n-placeholder="At least 8 characters" required />
+    </label>
+    <p class="dialog-error" id="auth-error" hidden></p>
+    <div class="dialog-actions">
+      <button class="btn btn-ghost" type="button" data-action="close-auth" data-i18n="Cancel">Cancel</button>
+      <button class="btn btn-primary" type="submit" id="auth-submit" data-i18n="Sign in">Sign in</button>
+    </div>
+    <p class="auth-switch">
+      <span id="auth-switch-text" data-i18n="Need an account?">Need an account?</span>
+      <button class="link-btn" type="button" data-action="toggle-auth-mode" id="auth-switch-btn" data-i18n="Create one">Create one</button>
+    </p>
+  </form>
+</dialog>
+
+<!-- signed-in account -->
+<dialog id="account-dialog" class="dialog">
+  <div class="dialog-form">
+    <h2 data-i18n="Your account">Your account</h2>
+    <p class="dialog-note" data-i18n="Decks you create are saved to this account. Only you can export them.">Decks you create are saved to this account. Only you can export them.</p>
+    <div class="account-row">
+      <span class="account-label" data-i18n="Signed in as">Signed in as</span>
+      <div class="account-email-row">
+        <span class="account-email" id="account-email"></span>
+        <button class="btn btn-sm" type="button" data-action="copy-email" data-i18n="Copy email">Copy email</button>
+      </div>
+    </div>
+    <div class="account-row">
+      <span class="account-label" data-i18n="Role">Role</span>
+      <div class="account-email-row">
+        <span class="account-email" id="account-role">Student</span>
+        <button class="btn btn-sm" type="button" data-action="toggle-role" id="role-toggle-btn">Switch to teacher</button>
+      </div>
+    </div>
+    <div class="dialog-actions">
+      <button class="btn btn-ghost" type="button" data-action="close-account" data-i18n="Close">Close</button>
+      <button class="btn" type="button" data-action="sign-out" data-i18n="Sign out">Sign out</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- the study roll: dated marks, the live run, and the milestones it passes -->
+<dialog id="streak-dialog" class="dialog roll-dialog">
+  <div class="dialog-form">
+    <h2 data-i18n="Your study roll">Your study roll</h2>
+    <p class="dialog-note" data-i18n="Every streak starts as dust. Each milestone is a real stage of stellar life, and the last one is the star ending in a blast.">Every streak starts as dust. Each milestone is a real stage of stellar life, and the last one is the star ending in a blast.</p>
+    <div id="streak-dialog-hero" class="roll-hero"></div>
+    <div id="streak-dialog-map" class="roll-map"></div>
+    <div id="streak-stages" class="roll-system"></div>
+    <div class="dialog-actions">
+      <button class="btn" type="button" data-action="close-streak" data-i18n="Done">Done</button>
+    </div>
+  </div>
+</dialog>
+
+
+
+<div id="toast" class="toast" role="status" hidden></div>
+
+<script src="digits.js"></script>
+<script src="learning.js"></script>
+<script src="sounds.js"></script>
+<script src="feedback.js"></script>
+<script src="pricing.js"></script>
+<script src="plans.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

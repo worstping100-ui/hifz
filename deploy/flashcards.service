@@ -1,0 +1,44 @@
+[Unit]
+Description=Flashcards server
+Documentation=file:///opt/flashcards/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=flashcards
+Group=flashcards
+WorkingDirectory=/opt/flashcards
+
+# The server reads .env-like settings from the environment. Keep HOST on
+# loopback and let Caddy handle TLS on 443.
+Environment=HOST=127.0.0.1
+Environment=PORT=8123
+Environment=DATA_DIR=/var/lib/flashcards
+Environment=TRUST_PROXY=1
+
+ExecStart=/usr/bin/node /opt/flashcards/server.js
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=10
+
+# systemd creates /var/lib/flashcards owned by the service user and makes it
+# the only writable path. Keep this in step with DATA_DIR above.
+StateDirectory=flashcards
+StateDirectoryMode=0700
+UMask=0077
+
+# A small hardening baseline that Node is happy with.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

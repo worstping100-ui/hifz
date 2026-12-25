@@ -1,0 +1,3902 @@
+{
+  "generatedAt": "2026-12-17T13:11:04.311Z",
+  "totalCards": 5480,
+  "runtime": false,
+  "backupDir": "C:\\Users\\LONGO\\Documents\\Default Project\\tmp\\science-card-backup-2026-12-17T13-11-04-165Z",
+  "decks": [
+    {
+      "title": "أحياء",
+      "cardCount": 602,
+      "difficulty": {
+        "1": 225,
+        "2": 159,
+        "3": 74,
+        "4": 103,
+        "5": 41
+      },
+      "retrieval": {
+        "recall": 198,
+        "recognition": 404
+      },
+      "promptKind": {
+        "fact": 525,
+        "list": 35,
+        "explanation": 40,
+        "procedure": 2
+      },
+      "missingWhy": 96,
+      "flags": [
+        {
+          "key": "b001",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b002",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b003",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b004",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b005",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b006",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b007",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b008",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b009",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b010",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b011",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b012",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b013",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b014",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b015",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b016",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b017",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b018",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b019",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b020",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b021",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b022",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b023",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b024",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b025",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b026",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b027",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b028",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b029",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b030",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b031",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b032",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b033",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b111",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b112",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b113",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b114",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b115",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b116",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b117",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b118",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b119",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b120",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b121",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b122",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b123",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b124",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b125",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b126",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b127",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b128",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b129",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b130",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b131",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b132",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b133",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b134",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b135",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b136",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b137",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b138",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b139",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b140",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b161",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b162",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b163",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b164",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b165",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b166",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b167",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b168",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b169",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b170",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b171",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b172",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b173",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b174",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b175",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b176",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b177",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b178",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b179",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b180",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b181",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b182",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b183",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b184",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b185",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b186",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b187",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b188",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b189",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b190",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b191",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b192",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b193",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "bio2122s-475d459c1636",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "b20152016-34"
+        }
+      ]
+    },
+    {
+      "title": "أدب",
+      "cardCount": 590,
+      "difficulty": {
+        "1": 226,
+        "2": 138,
+        "3": 111,
+        "4": 44,
+        "5": 71
+      },
+      "retrieval": {
+        "recall": 210,
+        "recognition": 380
+      },
+      "promptKind": {
+        "fact": 573,
+        "explanation": 12,
+        "list": 4,
+        "procedure": 1
+      },
+      "missingWhy": 0,
+      "flags": [
+        {
+          "key": "l20202021-33",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "l20182019-34"
+        }
+      ]
+    },
+    {
+      "title": "أسس الإحصاء",
+      "cardCount": 487,
+      "difficulty": {
+        "1": 204,
+        "2": 122,
+        "3": 71,
+        "4": 50,
+        "5": 40
+      },
+      "retrieval": {
+        "recall": 114,
+        "recognition": 373
+      },
+      "promptKind": {
+        "fact": 411,
+        "list": 69,
+        "explanation": 1,
+        "application": 6
+      },
+      "missingWhy": 28,
+      "flags": [
+        {
+          "key": "f4a26099-e695-43bd-ae59-2e1f47e9218d",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ddba9393-265e-4e33-8f68-04788a928793",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ce7608cc-3edb-44f9-932c-6e8ff2d2330f",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "2179fc5f-998f-41b2-a0ed-9c692f9f2915",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "db428297-cafd-412e-a310-5daa5118d3ef",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "6916c52f-9a90-4516-bf18-d32175b59825",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "f9717f16-cf68-47a1-8284-a5973093640f",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "3a789223-55e8-40f5-a684-51f39b896dac",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "bd25d626-e914-4f95-bbb7-bbd43ecd7669",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "7ff1cd74-3bcf-4b71-9ff9-75c071f1ffcd",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "2c6eacef-ff0d-42a7-9776-5dc65d8b4f89",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "127c8f15-9381-4766-b01c-3e4971a6755e",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "706916d5-831c-4c5f-8fcb-628ec9358a5b",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "02093f1d-cdcd-4fe9-a8f3-73cd3d09c8ea",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b03374f1-5571-452c-b55a-bd9cee1d724f",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "098e94f7-05ff-4b09-9c29-c24a2385af9c",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "6a0b2297-64a1-4d8a-88f8-31e2bf44ad2f",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "42570330-0a99-40ef-91e8-28510501cedb",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "6cd418df-3acf-471c-a466-868ed4ffd949",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "89af5350-ea28-4a91-9cf2-1b4538c0d82c",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "a70b8376-4603-4ffe-bc64-694ffdcfdb5b",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "14996acd-7e82-4807-ad52-cf764239f7ed",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "d518057a-d28d-40cd-a9a5-45df829d29cf",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "47b2d6c2-7b90-4666-9811-760f6971b2c9",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c2221124-d2bd-48f3-b592-114a05647a78",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "da6795f3-2a98-40e5-82c0-b691746a5f48",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "8a5544d5-3a89-47dc-845f-e3905185f487",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "9ce9e478-b54c-4823-812f-5d18fe6f847e",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "s20152016-12",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "s20142015-02"
+        },
+        {
+          "key": "s20152016-58",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "s20142015-38"
+        },
+        {
+          "key": "s20202021-32",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "s20182019-43"
+        },
+        {
+          "key": "s20212022-03",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "s20152016-19"
+        }
+      ]
+    },
+    {
+      "title": "التربية الإسلامية",
+      "cardCount": 547,
+      "difficulty": {
+        "1": 0,
+        "2": 273,
+        "3": 163,
+        "4": 75,
+        "5": 36
+      },
+      "retrieval": {
+        "recall": 210,
+        "recognition": 337
+      },
+      "promptKind": {
+        "fact": 514,
+        "explanation": 19,
+        "list": 14
+      },
+      "missingWhy": 0,
+      "flags": [
+        {
+          "key": "e20172018-45",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "i235"
+        },
+        {
+          "key": "e20202021-26",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "e20172018-25"
+        },
+        {
+          "key": "e20202021-37",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "e20172018-37"
+        },
+        {
+          "key": "e20212022-18",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "e20172018-42"
+        },
+        {
+          "key": "e20212022-21",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "e20172018-49"
+        },
+        {
+          "key": "e20212022-23",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "e20172018-30"
+        },
+        {
+          "key": "e20212022-28",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "e20172018-40"
+        },
+        {
+          "key": "e20212022-33",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "i235"
+        },
+        {
+          "key": "e20212022-34",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "e20172018-31"
+        },
+        {
+          "key": "e20212022-36",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "e20172018-32"
+        },
+        {
+          "key": "e20212022-39",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "e20172018-33"
+        },
+        {
+          "key": "e20212022-40",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "e20172018-28"
+        }
+      ]
+    },
+    {
+      "title": "انجليزي",
+      "cardCount": 531,
+      "difficulty": {
+        "1": 166,
+        "2": 158,
+        "3": 113,
+        "4": 50,
+        "5": 44
+      },
+      "retrieval": {
+        "recall": 210,
+        "recognition": 321
+      },
+      "promptKind": {
+        "fact": 508,
+        "explanation": 21,
+        "application": 1,
+        "procedure": 1
+      },
+      "missingWhy": 0,
+      "flags": [
+        {
+          "key": "g20232024-02",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "e345"
+        },
+        {
+          "key": "g20232024-08",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "g20202021-14"
+        }
+      ]
+    },
+    {
+      "title": "تاريخ",
+      "cardCount": 164,
+      "difficulty": {
+        "1": 82,
+        "2": 55,
+        "3": 0,
+        "4": 27,
+        "5": 0
+      },
+      "retrieval": {
+        "recognition": 164
+      },
+      "promptKind": {
+        "fact": 161,
+        "list": 2,
+        "procedure": 1
+      },
+      "missingWhy": 0,
+      "flags": [
+        {
+          "key": "h20212022-06",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "h20162017-03"
+        },
+        {
+          "key": "h20212022-36",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "h20202021-36"
+        },
+        {
+          "key": "h20212022-48",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "h20162017-54"
+        }
+      ]
+    },
+    {
+      "title": "تقنية المعلومات",
+      "cardCount": 489,
+      "difficulty": {
+        "1": 228,
+        "2": 161,
+        "3": 14,
+        "4": 77,
+        "5": 9
+      },
+      "retrieval": {
+        "recognition": 472,
+        "recall": 17
+      },
+      "promptKind": {
+        "fact": 450,
+        "explanation": 4,
+        "list": 32,
+        "procedure": 3
+      },
+      "missingWhy": 17,
+      "flags": [
+        {
+          "key": "04ab0855-321b-406b-87f7-6484d72a7afc",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "5a33e0ee-46ce-4643-8019-2c3de9eee5b1",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "93512a9b-70f4-40be-9287-7e8506c7d4ab",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "a6ffd0c8-3deb-4e2c-a996-94ee13c716b4",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "d9d7a2ef-d40c-4df5-b4d9-bb6d4e6942d0",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "80cfd7a0-4c43-487d-9107-a9c866d52e1f",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ca157a11-b004-466b-98dd-ae5a6137858f",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "4be96ba3-66a2-4133-8779-a307b74d484c",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "bf578b15-7aeb-4fd2-a183-f6639ce160b0",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "f2ca9279-96af-4460-9e86-d936c9a49b1e",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "681e5a70-0816-4448-94eb-eb7068d0110b",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "99e13495-ae76-4064-bf71-20a469bc0562",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "aa84bc39-a474-4902-abea-9ee1e5d7ec89",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "1f54de73-1ea1-44b8-9735-095627c3ea93",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "2c2fdd93-7f61-4ad2-a21d-9490342bdbbf",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "1e44e013-91b9-4d3f-b405-648abaec7740",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "9d1dd5b1-9edf-4c8a-9bd2-0c7d513128b5",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "t20182019-64",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "t20162017-30"
+        },
+        {
+          "key": "t20202021-78",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "t20162017-36"
+        },
+        {
+          "key": "t20202021-97",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "t20182019-75"
+        }
+      ]
+    },
+    {
+      "title": "رياضيات",
+      "cardCount": 120,
+      "difficulty": {
+        "1": 46,
+        "2": 29,
+        "3": 17,
+        "4": 16,
+        "5": 12
+      },
+      "retrieval": {
+        "recall": 57,
+        "recognition": 63
+      },
+      "promptKind": {
+        "fact": 103,
+        "list": 4,
+        "application": 13
+      },
+      "missingWhy": 57,
+      "flags": [
+        {
+          "key": "7207ef0d-8539-478b-88c2-c36714a823c8",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "3d7eb54a-d7e7-401b-8093-7075c5518429",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "f4daa6ae-2660-4a0b-b705-940fc9f4c32b",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "97798486-7d18-4177-8f61-a072aa5ddb88",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "9aeba395-1fb2-4c36-a8a2-a3ed170b7ffb",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "d08eb7a5-2860-48de-b3d8-bc2a6da21006",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "42cbe496-438f-41b4-81f1-70eabc9ce04c",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "cbe042af-3cb9-43c1-adbf-75bb6079e752",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ad3534f8-9d8e-43a0-b0da-04a48bf09038",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "6e01b648-12b0-4e75-aab9-1be06c8c9bd1",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "8c59fb57-fab4-4379-9a78-5b208e30f81f",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "bd75001d-453d-49a6-b04b-176ef9412b84",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "45587e1b-4e75-42f0-bb33-81b98df9e028",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "e6ce635e-9f1b-4d74-a47a-8143eb9017b5",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "459d97b5-9b61-4abb-95cb-c6031991f1c0",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "41c0bc22-0d45-43c4-b133-1510db62ef48",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "f1c03408-8c46-447c-b94f-932cb945fc84",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "0f407c1a-49ee-484f-bfdd-8467c10b50c7",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "69536dc6-c6b7-42f3-8aba-332a403b7401",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ab15412e-a917-4630-94b3-ff319c88902f",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "98aef60e-7ee8-43ae-bd2d-b4451a0ba99a",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c364c063-f62c-4abe-afa2-d09da18b0e76",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "5164afa7-b421-445c-9099-fc3fb0c9c033",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c837d10c-78ab-4452-a1ef-7d1f08adbfa6",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "09bbb3f8-435a-457e-bee4-2786d5af6e39",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "8496ff86-96c9-40a6-bd69-940682773e69",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "482718f0-d634-48be-8ec7-21f662fc5ba7",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "5a7ef3d0-76d0-4d6f-b581-f2d30d4d2409",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "239d05c0-9978-4024-b955-66f7ad0d364f",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ececbdfe-7859-4a18-8a37-7aed21f404f6",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "d2dd13be-e671-45a8-bb6f-833bb56eebcb",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "9c81a819-765e-411a-b12c-97172c4acab0",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "a4ce39a8-3c2e-4b2c-83c4-e90964e7624a",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "2db466fc-10d6-47d5-9adc-b51f95f007e6",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "02a7bedd-0a34-4292-ae11-13d17f6c9b2b",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "0312f9a6-5953-4898-b09a-814fc223f804",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "e21d53db-3599-4659-9dde-645e6608da65",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "16ae40d5-4efd-4165-a8d5-389f2b1d540b",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "68614e59-4d03-4105-a63b-b55e4820bdb6",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "a14efc35-7d27-4f3c-af8d-403adb2d7556",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "efa67f34-c97d-40a7-920f-96b0ae672486",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "2ff68fb1-c43e-412d-80a8-9ae302bed4da",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "8ea6d775-1995-4f11-ae56-3491d83ed705",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "efb16dad-758f-4114-9366-1cc1a6937705",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "8b09d4d4-4019-4499-86dd-a3d44ec08986",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "1b26d5fe-2594-4f5c-a85f-e7dba50ae3ca",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "66e6fe82-36d6-42fd-9e5e-5dc64084133c",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "753f582f-a4fb-4719-b629-1c9aba00b283",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "40c70fb6-4fe5-41e1-97ed-927e2bfc66d4",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "d9eae6e7-0b26-4b25-828f-141b718a6a7f",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "319caca0-4233-4ba7-b267-ad4d78f27847",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "1962374c-1c3b-4d2c-9677-32d1b16c5190",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "f37080eb-f734-46f8-a71a-7518625a938e",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "3805e64f-7f65-4fb7-81a4-edc0c7912526",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ea435237-2913-4c22-8eb2-be4778b54fd4",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "786c9d51-2864-415b-bdc9-2d4321b9364a",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "817e753a-232b-478a-8fb8-b7a0b1e83f74",
+          "type": "missing_explanation",
+          "severity": "info"
+        }
+      ]
+    },
+    {
+      "title": "عربي",
+      "cardCount": 645,
+      "difficulty": {
+        "1": 247,
+        "2": 152,
+        "3": 112,
+        "4": 102,
+        "5": 32
+      },
+      "retrieval": {
+        "recall": 211,
+        "recognition": 434
+      },
+      "promptKind": {
+        "fact": 591,
+        "list": 41,
+        "explanation": 13
+      },
+      "missingWhy": 0,
+      "flags": [
+        {
+          "key": "a20162017-28",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "a20152016-28"
+        },
+        {
+          "key": "a20182019-42",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "a20162017-30"
+        },
+        {
+          "key": "a20202021-24",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "a20172018-35"
+        },
+        {
+          "key": "a20202021-38",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "a20162017-44"
+        },
+        {
+          "key": "a20212022-50",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "a20182019-30"
+        }
+      ]
+    },
+    {
+      "title": "فيزياء ميكانيكا",
+      "cardCount": 256,
+      "difficulty": {
+        "1": 121,
+        "2": 78,
+        "3": 13,
+        "4": 40,
+        "5": 4
+      },
+      "retrieval": {
+        "recall": 32,
+        "recognition": 224
+      },
+      "promptKind": {
+        "fact": 254,
+        "list": 1,
+        "explanation": 1
+      },
+      "missingWhy": 32,
+      "flags": [
+        {
+          "key": "c8cf46f6-43ef-4d1c-8ec4-ad60337d9543",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "e3e98357-351a-4709-87f6-44c4bb9a7a85",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "83b85576-9fba-44bf-83bf-4636c815a633",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "9640e5da-5032-4671-9ff2-77fefba44c41",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "dde10ce1-0854-48ad-8103-4058d1935feb",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c2e00a2f-7f63-47b2-842b-23f29089ed64",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ef5b58f3-2afa-44c6-bc3c-85baab7bcd0e",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "0a2fd4df-9537-4a0c-a860-b27712313729",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "618ccebe-8f60-4ccd-8f9a-87aeb6645a04",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "d8637386-224d-492a-a0a4-b56b321288de",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "76ff4715-9f8f-40e8-912e-52a686acb6e4",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c9dd5863-61e2-4347-b631-bd24c47ef7c2",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c2998b2c-b4c4-4e12-832a-af9328ec6923",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ded57d43-e9d7-459d-9ba4-ae11415dd70c",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "4b618485-544c-427f-83da-d67f439c0369",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "37d217ad-6694-4fb1-a0e2-627f686eed32",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ebd1ee6b-4c0e-4429-b298-976e2d6d6b9b",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "74278980-96a0-476b-839f-3cd885b7228f",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "d3bc2a9a-b824-46a2-b747-e4f96fb197bf",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "91c6b74a-78cb-4081-a9c0-9c5605a27877",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "cdeaf28a-8d2a-4a95-a84f-6e9e29323d1c",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "f07b4599-b0aa-49c2-b7a9-3e491eb5e542",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "953a3fe4-0d37-484f-ad07-f6a0438b5c90",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "1a835763-9d14-4218-8b97-50b061e5a9c2",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "cae1efdf-39e1-4ca6-a0b0-a7114896b3f4",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b04dc0f6-67d3-42dc-8099-ec52a8bdf991",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "db0b7af3-a132-464e-802f-2086fbd976e7",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "fdf2634c-30d4-4e60-a59a-f6875d3580d4",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "328ba764-615c-4aa6-b339-5b081c6c57e3",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "91116d72-f43c-4fe6-8b12-7b8229e3dc05",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "e244231b-8459-48f2-8ba9-ae789b0f57d3",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ea3fef61-7c1d-4597-8f4d-4e5d0dcb07df",
+          "type": "missing_explanation",
+          "severity": "info"
+        }
+      ]
+    },
+    {
+      "title": "فيزياء",
+      "cardCount": 306,
+      "difficulty": {
+        "1": 121,
+        "2": 76,
+        "3": 40,
+        "4": 53,
+        "5": 16
+      },
+      "retrieval": {
+        "recall": 101,
+        "recognition": 205
+      },
+      "promptKind": {
+        "fact": 276,
+        "explanation": 4,
+        "list": 26
+      },
+      "missingWhy": 101,
+      "flags": [
+        {
+          "key": "28aefa54-8492-44e8-82fc-1232f9934ef6",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "9c4f0ce0-6997-4841-b791-e8cd7893bd1c",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "f04d2eaa-a915-4fb2-8661-d456f5c161c5",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "6d7770ff-7b26-4823-bb61-bd8307d51737",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "d823fecc-2fe4-4e2a-98fd-a9786697db06",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "3d583fc0-3e4a-4ace-94c1-349ac32ed9b9",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "4669863d-2ab0-4d47-aaef-83c15c4d6966",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b9512d09-1d3f-4054-b119-c59fb717a376",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "8ba7cc2e-1b35-41d5-b13c-9dddee484930",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "55132d5c-7b55-48f9-9eb6-4705f98b937d",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "fd5e530e-94a5-41f3-9631-d0e42177a7d1",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "166fdea5-662d-4534-a4f0-ce0dc2e8f982",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "e5767f18-860d-49d9-804c-99c4f03d84f7",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "5b3d80f6-c067-4ca6-9e2b-958e839b5062",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "737a014e-b075-4993-919e-8d97baa44edd",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "4198c4d2-1956-42b9-bf9c-d5b2c68d2c72",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "57ae3ffe-e696-4c46-bbc0-ea134ad175b7",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "1a829132-6674-4161-8bf0-1d1f08faa9c6",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "406befb6-942a-40bf-9ce8-2193cd9c9345",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "1a1c70e9-4f77-4b04-8df9-df847dc8eaab",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c11b24ff-2df2-4cd0-84b5-b47d587d80cf",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ecbf0f9b-aa64-4ea5-8f7d-8abd97d4bb61",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "61bd8532-c4cd-4d99-8ff2-7988a72ab733",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "f0c7669d-87a2-4f93-af66-37aff0a96286",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "426c0430-7309-43c4-91dd-370694c6d803",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "2a1fc2fd-bf27-494d-bad5-84115088f3c9",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "8d842c69-c422-4c98-b423-9e952c18de8f",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c7f55eb1-e950-487f-9664-22b53f8987d0",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c21d97d2-d10b-406f-ba53-38e2d7156377",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "9784b790-f696-4ac7-860b-4d7e9044145c",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ec42f1cb-62ca-4c90-860a-b2a231a99cbe",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "3190834c-7be7-4950-915a-fd3200a43801",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "b08d795f-2cfd-456e-a585-8468fdca7379",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "45ec2efc-c784-4608-873f-1988e020dbaf",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c2f62752-ead0-4266-9d17-42325a64e11f",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "cae1c4c3-bd4c-4bb0-a839-45737013bb04",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "3246e339-a7c0-4157-840e-998efc4a8f54",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "0565531f-70a7-473d-8ae2-039f6a9c78b6",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ddbddcf1-41d5-4476-b63d-4569ff9112f1",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "3cbba0eb-1659-424c-aa74-fd5f9122e1e6",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "a4de1efb-4022-405c-b27a-15f1ec6c1194",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "a182fdc9-bc35-47e3-86a0-bff41021a5a2",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ae444d65-e824-44e7-a6d6-c2b024abe0a2",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "a3795135-9242-4d9b-94db-201f00bebf08",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "187e4348-42bf-4415-9a08-d58acabe7c9c",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "49917707-72a2-47f2-823a-10c1540ecc95",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "fee339f8-0bce-46c2-a10f-d67b6fdad398",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ff2a3643-949b-460e-b6bb-0a1b84000c39",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "5c85810e-3006-4d62-82d5-7bf126c4d865",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "91819cc3-cfa5-48d6-b91b-7a9eeaccbdcd",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "396d28f5-e5c6-4eff-a40e-3e93e37824f9",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "9542a231-586b-49e2-9bb9-c8114c7b3521",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "f367317f-2723-4ede-a799-b9185b6159b7",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "2088faed-7b71-4702-b5a4-b140348ae04b",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c126b27b-8a2b-4ed4-9641-d5cd270400f5",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "f3b756f1-1124-4573-907b-4d7bc86e27db",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "87aab666-6429-4eb1-80a6-f6569aabeda1",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "82f1865a-0dcf-42f8-80d9-068487593081",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "2e4908ec-998a-40a9-a23d-b633be4f4307",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "a02ecc57-3467-4e18-afd4-012bbf9ef356",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "7e538bb3-77f4-45e9-bc72-4310b5bf9242",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "90dff883-75a4-4c9d-b0af-5d2a40b1bafb",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "79f49778-f9b2-450a-8b18-5a80b3ef72ef",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "4991b8c0-72fc-4f0a-aee8-61338955ccea",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "27a89dc7-9e24-4b2a-8290-83055d223bf8",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "3eeede90-d94e-447a-aa3a-e3e7a52adfcc",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "1b56b67c-ab68-46b7-8545-e8a6faac713c",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ed29a56c-80f0-413b-9eba-4d40c4a83ec8",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "792aa661-09c7-4037-8ec9-231a9973ee52",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "73aa066c-0709-43e1-b9e1-b370873fa100",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "036e799d-6691-4f6e-87bc-d22f77ab2263",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "5a4a02cb-8e22-4aa2-bf42-48f0451d4496",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "4145f14a-027e-4b2e-a61a-823b1bd34ae9",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "12a6fcac-9878-44ba-b2e4-9ced73ca4293",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ff04bfbd-ace5-4248-9e84-b785aa3b3f75",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "f2ab7aad-a366-4068-bed7-8d4b1f85188e",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "8470544f-0eb1-4539-895d-97906054b321",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "799b64f9-ee42-4ef1-8fc9-dfcb77c70183",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "bb73e63a-d236-45e3-91b6-14f1e032a23a",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "de8f1037-40ec-49d2-840c-2015025581fd",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "9d2ed36a-395f-486c-b753-c02ec1d7ffa4",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "4bb89881-de51-4686-8e48-22d043d1aaec",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "ad6af1c3-3e51-4fdb-9bfd-ed5da98121c1",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "7be11634-b724-4dd7-b631-e56102e8e35b",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "f5e31493-6795-4bf8-8ece-88d9a91b751e",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "f116ca30-6af5-4c3d-aead-1181c89bf6b4",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "f0a28883-ce34-4840-a475-48e3fbecc092",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "d4fe4e64-ccb5-4275-968c-fe569cd01650",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "0dc75f59-cae3-4a60-9e45-0069eeb88855",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "00ab3d52-be5b-490d-8a69-5a8e528b82e8",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "edd2c6e7-1555-4356-a68f-aa21ea152e99",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "1f92e3a1-3592-4535-8f1e-390209265948",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "5487fbd6-43aa-46b4-8139-533ea8b21fdb",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "bed3d769-5a33-4e28-a87f-9a152804f3ae",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "88e1a0c8-5302-4ddc-bbe9-6dcd040f9e1e",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "5096b3ea-b996-4b96-9d5b-d4cf6b72bb33",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "d0a409cc-a2c6-4fdb-b223-ce09a7aec499",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "6cdeec7b-670e-4dd0-84e2-88ed01515e07",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "7af275b8-c740-4dee-b2fd-f33db970912e",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "9ea72106-98a2-4048-9ab7-c84bd5798fbe",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "a0ecfdd5-b25b-425c-9dc6-fad5762aa68e",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "d4fe4e64-ccb5-4275-968c-fe569cd01650"
+        },
+        {
+          "key": "d9ac1c55-530d-4321-b1b3-54ba31773230",
+          "type": "missing_explanation",
+          "severity": "info"
+        }
+      ]
+    },
+    {
+      "title": "كيمياء",
+      "cardCount": 743,
+      "difficulty": {
+        "1": 223,
+        "2": 214,
+        "3": 147,
+        "4": 88,
+        "5": 71
+      },
+      "retrieval": {
+        "recall": 346,
+        "recognition": 389,
+        "discrimination": 8
+      },
+      "promptKind": {
+        "fact": 636,
+        "explanation": 55,
+        "list": 52
+      },
+      "missingWhy": 346,
+      "flags": [
+        {
+          "key": "c001",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c002",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c003",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c004",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c005",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c006",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c007",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c008",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c009",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c010",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c011",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c012",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c013",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c014",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c015",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c016",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c017",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c018",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c019",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c020",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c021",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c022",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c023",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c024",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c025",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c026",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c027",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c028",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c029",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c030",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c031",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c032",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c033",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c034",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c035",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c036",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c037",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c038",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c039",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c040",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c041",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c042",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c043",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c044",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c045",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c046",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c047",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c048",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c049",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c050",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c051",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c052",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c053",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c054",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-01",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-02",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-03",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-04",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-05",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-06",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-07",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-08",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-09",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-10",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-11",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-12",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-13",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-14",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-15",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-16",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-17",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-18",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-19",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-20",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-21",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-21",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "c036"
+        },
+        {
+          "key": "u2-22",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-23",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-24",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-25",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-26",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-27",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-28",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-29",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-30",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-31",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-32",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-33",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-34",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-35",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-36",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-37",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-38",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-39",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-40",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-41",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-42",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-43",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-44",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-45",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-46",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-47",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u2-48",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-01",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-02",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-03",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-04",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-05",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-06",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-07",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-08",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-09",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-10",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-11",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-12",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-13",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-14",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-15",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-16",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-17",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-18",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-19",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-20",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-21",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-22",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-23",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-24",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-25",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-26",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-27",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-28",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-29",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-30",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-31",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-32",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-33",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-34",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-35",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-36",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-37",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-38",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-39",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-40",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-41",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-42",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-43",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-44",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-45",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-46",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-47",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u3-48",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-01",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-02",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-03",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-04",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-05",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-06",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-07",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-08",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-09",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-10",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-11",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-12",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-13",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-14",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-15",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-16",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-17",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-18",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-19",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-20",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-21",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-22",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-23",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-24",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-25",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-26",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-27",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-28",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-29",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-30",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-31",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-32",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-33",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-34",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-35",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-36",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-37",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-38",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-39",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-40",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-41",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-42",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-43",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-44",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-45",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-46",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-47",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u4-48",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-01",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-02",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-03",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-04",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-05",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-06",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-07",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-08",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-09",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-10",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-11",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-12",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-13",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-14",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-15",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-16",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-17",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-18",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-19",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-20",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-21",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-21",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "u4-26"
+        },
+        {
+          "key": "u5-22",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-23",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-24",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-25",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-26",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-27",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-28",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-29",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-30",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-31",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-32",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-33",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-34",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-35",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-36",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-37",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-38",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-39",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-40",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-41",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-42",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-43",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u5-44",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-01",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-02",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-03",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-04",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-05",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-06",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-07",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-08",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-09",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-10",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-11",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-12",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-13",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-14",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-15",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-16",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-17",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-18",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-19",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-20",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-21",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-22",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-23",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-24",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-25",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-26",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-27",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-28",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-29",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-30",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-31",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-32",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-33",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-34",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-35",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-36",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-37",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-38",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-39",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-40",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-41",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-42",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-43",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-44",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-45",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-46",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-47",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-48",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-49",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-50",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-51",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-52",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-53",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-54",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-55",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-56",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-57",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u6-58",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-01",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-02",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-03",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-03",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "u4-43"
+        },
+        {
+          "key": "u7-04",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-05",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-06",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-07",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-08",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-09",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-10",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-11",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-12",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-13",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-14",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-15",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-16",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-17",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-18",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-19",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-20",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-21",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-22",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-23",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-24",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-25",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-26",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-27",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-28",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-29",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-30",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-31",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-32",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-33",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-34",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-35",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-36",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-37",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-38",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-39",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-40",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-41",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-42",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-43",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-44",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-45",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "u7-46",
+          "type": "missing_explanation",
+          "severity": "info"
+        },
+        {
+          "key": "c20182019-02",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "c20102011-10"
+        },
+        {
+          "key": "c20182019-25",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "c20112012-08"
+        },
+        {
+          "key": "c20142015-m08",
+          "type": "duplicate_prompt",
+          "severity": "review",
+          "otherKey": "c20102011-m11"
+        }
+      ]
+    }
+  ]
+}

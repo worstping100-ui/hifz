@@ -1,0 +1,631 @@
+{
+  "year": "2021-2022",
+  "tf": [
+    [
+      "If you think you might need to spend more money than you have in your account, you should get a university student account.",
+      true,
+      "Student accounts usually offer an interest-free overdraft for such situations."
+    ],
+    [
+      "\"Maintain\" means to break something.",
+      false,
+      "\"Maintain\" means to keep something in good condition or continue it."
+    ],
+    [
+      "\"Application\" means a spoken suggestion.",
+      false,
+      "\"Application\" is a formal written request; a spoken suggestion is a \"suggestion\"."
+    ],
+    [
+      "A tour guide is someone who writes articles for newspapers and magazines.",
+      false,
+      "That is a journalist; a tour guide shows visitors around places."
+    ],
+    [
+      "A ferry is a car that transports people and goods.",
+      false,
+      "A ferry is a boat that carries people and goods across water."
+    ],
+    [
+      "The shoulder is the joint that connects the foot to the leg.",
+      false,
+      "The shoulder connects the arm to the trunk; the ankle connects the foot to the leg."
+    ]
+  ],
+  "mcq": [
+    [
+      "___ give information about the noun that is necessary to understand the sentence.",
+      [
+        "Conditional sentences",
+        "Defining relative clauses",
+        "Non defining relative clauses",
+        "compound nouns"
+      ],
+      1,
+      "A defining clause identifies which person or thing we mean, so it is essential."
+    ],
+    [
+      "If I ___ a good tour guide if I'd spoken more languages.",
+      [
+        "would be",
+        "could have been",
+        "had been",
+        "will be"
+      ],
+      1,
+      "The if-clause is past perfect, so the result uses a perfect modal: could have been."
+    ],
+    [
+      "___ often use language which is similar to spoken language.",
+      [
+        "Non-defining clauses",
+        "Defining clauses",
+        "Formal letters",
+        "Informal letters"
+      ],
+      3,
+      "Informal letters use contractions and everyday expressions like conversation."
+    ],
+    [
+      "The last time I saw her was in 2001. This means:",
+      [
+        "I haven't seen her since 2001",
+        "I had seen her for three years",
+        "I saw her last month",
+        "I don't see her in 2001"
+      ],
+      0,
+      "The last time in 2001 means she has not been seen since then."
+    ],
+    [
+      "They ___ for Tripoli yesterday.",
+      [
+        "had left",
+        "leave",
+        "has left",
+        "left"
+      ],
+      3,
+      "The finished past time \"yesterday\" needs the past simple."
+    ],
+    [
+      "\"Install\" means ___.",
+      [
+        "take out",
+        "turn on",
+        "pick up",
+        "put in"
+      ],
+      3,
+      "To install software or equipment is to put it in place and make it ready."
+    ],
+    [
+      "\"Advice\" is ___.",
+      [
+        "an adverb",
+        "a verb",
+        "an adjective",
+        "a noun"
+      ],
+      3,
+      "\"Advice\" is an uncountable noun; the verb is \"advise\"."
+    ],
+    [
+      "Dropping water, milk, etc. is called ___.",
+      [
+        "drinking",
+        "clicking",
+        "pushing",
+        "spilling"
+      ],
+      3,
+      "To spill a liquid is to let it fall or flow out by accident."
+    ],
+    [
+      "Some people put their money into a savings account, and other people prefer ___ in property or stocks and shares.",
+      [
+        "invest",
+        "allow",
+        "permit",
+        "charge"
+      ],
+      0,
+      "We invest money in property, stocks and shares."
+    ],
+    [
+      "To make \"enrol\" a noun, add ___.",
+      [
+        "-ation",
+        "-ment",
+        "-ance",
+        "-sion"
+      ],
+      1,
+      "Enrol + -ment = enrolment."
+    ],
+    [
+      "When you get in a car, you ___ put on your seat belt.",
+      [
+        "needn't",
+        "need to",
+        "don't have to",
+        "mustn't"
+      ],
+      1,
+      "\"Need to\" expresses the obligation to wear a seat belt."
+    ],
+    [
+      "Unless he makes a big effort this term, ___ the end-of-year exams.",
+      [
+        "he doesn't get through",
+        "he will get through",
+        "he won't get through",
+        "he wouldn't get through"
+      ],
+      2,
+      "\"Unless\" means \"if not\", so the result is negative: he won't get through."
+    ],
+    [
+      "\"Streets aren't as clean as they used to be\" means:",
+      [
+        "streets have never been cleaned",
+        "streets were dirtier than now",
+        "in the past, streets were cleaner than now",
+        "nowadays streets are cleaner than before"
+      ],
+      2,
+      "The comparison shows a decline in cleanliness over time."
+    ],
+    [
+      "With phrasal verbs, pronoun objects must come before the ___.",
+      [
+        "noun",
+        "verb",
+        "preposition",
+        "adjective"
+      ],
+      2,
+      "We say \"turn it up\", with the pronoun before the particle/preposition."
+    ],
+    [
+      "Money you pay to a company so you can get money if your car is lost or damaged is:",
+      [
+        "a current account",
+        "car insurance",
+        "a deposit",
+        "a bank card"
+      ],
+      1,
+      "Car insurance covers loss or damage to the car."
+    ],
+    [
+      "___ are mandatory to help the language school select the right level for you.",
+      [
+        "Maximums",
+        "Courses",
+        "Placement tests",
+        "Fees"
+      ],
+      2,
+      "Placement tests determine the learner's level."
+    ],
+    [
+      "I've got ___ work to finish, so can you wait a minute?",
+      [
+        "much",
+        "many",
+        "a little",
+        "a few"
+      ],
+      2,
+      "\"Work\" is uncountable, so \"a little\" is correct."
+    ],
+    [
+      "A person who works in a library is:",
+      [
+        "a surgeon",
+        "a job seeker",
+        "a lifeguard",
+        "a librarian"
+      ],
+      3,
+      "A librarian manages and organizes a library."
+    ],
+    [
+      "\"Ski resort / sightseeing / boarding card\" are compound nouns connected to:",
+      [
+        "travelling",
+        "recovering",
+        "advertising",
+        "studying"
+      ],
+      0,
+      "All these words belong to the topic of travel and holidays."
+    ],
+    [
+      "Fatima ___ a loan last week to buy her flat.",
+      [
+        "was got",
+        "has been got",
+        "gets",
+        "got"
+      ],
+      3,
+      "\"Last week\" requires the past simple: got."
+    ],
+    [
+      "If I were you, ___.",
+      [
+        "I'd apply",
+        "I'd have applied to",
+        "I'll apply",
+        "I'd applied to"
+      ],
+      0,
+      "Second conditional advice: If I were you, I would apply."
+    ],
+    [
+      "We use ___ when we talk about something that happened before we expected it.",
+      [
+        "just + present perfect",
+        "ever + present perfect",
+        "yet + present perfect",
+        "already + present perfect"
+      ],
+      3,
+      "\"Already\" with the present perfect means something happened sooner than expected."
+    ],
+    [
+      "I have been at this college ___ four years.",
+      [
+        "ever",
+        "since",
+        "for",
+        "already"
+      ],
+      2,
+      "\"For\" is used with a period of four years."
+    ],
+    [
+      "Police officers use ___ to identify people who are driving too fast.",
+      [
+        "radar speed guns",
+        "radar detectors",
+        "keys",
+        "metal detectors"
+      ],
+      0,
+      "Radar speed guns measure the speed of vehicles."
+    ],
+    [
+      "It shouldn't take more than 15 minutes to drive there ___.",
+      [
+        "because there isn't much traffic",
+        "because it's a very nice hotel",
+        "because it's very easy",
+        "because you send the letter today"
+      ],
+      0,
+      "Light traffic explains the short driving time."
+    ],
+    [
+      "\"If Nour parked his car carefully, he wouldn't have broken a light\" means:",
+      [
+        "Nour doesn't park his car carefully, so he breaks a light",
+        "Nour didn't park his car carefully, so he broke a light",
+        "Nour parked his car carefully, so he didn't break a light",
+        "Nour parks his car carefully, so he doesn't break a light"
+      ],
+      1,
+      "The unreal past condition refers to a past action that actually happened."
+    ],
+    [
+      "To make the opposite of \"connect\", we use the prefix ___.",
+      [
+        "un-",
+        "in-",
+        "im-",
+        "dis-"
+      ],
+      3,
+      "Disconnect = dis- + connect."
+    ],
+    [
+      "The writer uses examples to ___.",
+      [
+        "make adjectives stronger",
+        "make a previous sentence clearer",
+        "make the reader want to read to get the answer",
+        "show that a whole sentence is surprising or important"
+      ],
+      1,
+      "Examples clarify and support the preceding statement."
+    ],
+    [
+      "The part of a town facing the sea is the:",
+      [
+        "entertainment",
+        "brochure",
+        "seafront",
+        "atmosphere"
+      ],
+      2,
+      "The seafront is the part of a town along the coast."
+    ],
+    [
+      "You have always wanted to fly. You should like the ___.",
+      [
+        "Navy Force",
+        "Soldier",
+        "Air Force",
+        "Land Force"
+      ],
+      2,
+      "The Air Force is the military branch that operates aircraft."
+    ],
+    [
+      "I ___ be back later than 8 o'clock tonight or my parents will be angry.",
+      [
+        "must",
+        "needn't",
+        "don't have to",
+        "mustn't"
+      ],
+      3,
+      "\"Mustn't\" expresses prohibition: it is not allowed."
+    ],
+    [
+      "He ___ like Chinese food but now he loves it.",
+      [
+        "didn't use to",
+        "doesn't use to",
+        "wasn't using to",
+        "used to"
+      ],
+      0,
+      "Past habit with a negative: didn't use to."
+    ],
+    [
+      "We use ___ to talk about an action that was taking place at a specific time in the past, or was interrupted by another action.",
+      [
+        "the past perfect continuous",
+        "the past continuous",
+        "the past perfect",
+        "the past simple"
+      ],
+      1,
+      "The past continuous sets the background action in progress."
+    ],
+    [
+      "If I have any currency left over after the trip, I ___ it for my next visit.",
+      [
+        "keep",
+        "will keep",
+        "would keep",
+        "would have kept"
+      ],
+      1,
+      "First conditional: if + present simple, will + base verb."
+    ],
+    [
+      "My classes ___ tomorrow at nine o'clock.",
+      [
+        "was starting",
+        "start",
+        "started",
+        "is starting"
+      ],
+      1,
+      "Present simple is used for a fixed timetable: classes start at nine o'clock."
+    ],
+    [
+      "I've already ___.",
+      [
+        "it turned up",
+        "turned it up",
+        "up it turned",
+        "turned up it"
+      ],
+      1,
+      "With a pronoun object: turned it up."
+    ],
+    [
+      "Very important",
+      [
+        "vital",
+        "luxurious",
+        "personal",
+        "nervous"
+      ],
+      0,
+      "\"Vital\" means extremely important or essential."
+    ],
+    [
+      "She felt sleepy and decided ___.",
+      [
+        "she was going to get to bed early",
+        "she saw that classes started in June",
+        "she thought she would be a pilot",
+        "she knew she would be travelling for work"
+      ],
+      0,
+      "The decision matches the feeling of sleepiness."
+    ],
+    [
+      "She told us to be quiet as we ___ too much noise.",
+      [
+        "had made",
+        "made",
+        "were making",
+        "has made"
+      ],
+      2,
+      "Past continuous describes the action in progress at that moment."
+    ],
+    [
+      "The magazine ___ every month.",
+      [
+        "is published",
+        "is being published",
+        "was published",
+        "has been published"
+      ],
+      0,
+      "Present simple passive for a regular schedule."
+    ],
+    [
+      "Most private homes ___ smoking indoors.",
+      [
+        "do not avoid",
+        "allow",
+        "do not permit",
+        "permit"
+      ],
+      2,
+      "The plural subject and negative meaning need \"do not permit\"."
+    ],
+    [
+      "A lifeguard is someone who ___.",
+      [
+        "is responsible for the safety of swimmers",
+        "operates on people in hospital",
+        "does general office work",
+        "looks after passengers on a plane"
+      ],
+      0,
+      "A lifeguard watches over swimmers at a pool or beach."
+    ],
+    [
+      "I work with friendly people and I get a good ___.",
+      [
+        "balance",
+        "account number",
+        "salary",
+        "withdrawal"
+      ],
+      2,
+      "A salary is the money paid for a job."
+    ],
+    [
+      "Fatima, ___ article was in the science magazine yesterday, is a very talented girl.",
+      [
+        "where",
+        "which",
+        "who",
+        "whose"
+      ],
+      3,
+      "\"Whose\" shows possession: her article."
+    ],
+    [
+      "Things you put over your ears to listen privately are:",
+      [
+        "a scarf",
+        "a hat",
+        "glasses",
+        "headphones"
+      ],
+      3,
+      "Headphones are worn over the ears for private listening."
+    ],
+    [
+      "I know he ___ when I get home; he always goes to bed early.",
+      [
+        "would be sleeping",
+        "will be sleeping",
+        "was sleeping",
+        "slept"
+      ],
+      1,
+      "Future continuous describes an action in progress at a future time."
+    ],
+    [
+      "___ means allowed into a place.",
+      [
+        "discussed",
+        "enrolled",
+        "admitted",
+        "enhanced"
+      ],
+      2,
+      "\"Admitted\" means allowed to enter a place."
+    ],
+    [
+      "___ most of his friends, Mike can't use a computer.",
+      [
+        "Therefore",
+        "For example",
+        "Unlike",
+        "Such as"
+      ],
+      2,
+      "\"Unlike\" contrasts Mike with his friends."
+    ],
+    [
+      "\"Puzzled\" means ___.",
+      [
+        "surprised",
+        "annoyed",
+        "bored",
+        "interested"
+      ],
+      0,
+      "Puzzled means confused or surprised because something is not understood."
+    ],
+    [
+      "We ___ when we saw the police car.",
+      [
+        "speeded",
+        "have speeded",
+        "were speeding",
+        "speed"
+      ],
+      2,
+      "Past continuous describes the action in progress when the police car appeared."
+    ],
+    [
+      "Activity in your bank account is called a:",
+      [
+        "monthly instalment",
+        "transaction",
+        "car insurance",
+        "down payment"
+      ],
+      1,
+      "A transaction is any movement of money in or out of an account."
+    ],
+    [
+      "___ is the most important quality in an interpreter.",
+      [
+        "Remaining calm under pressure",
+        "Being nervous in conferences",
+        "Forgetting some figures",
+        "Wasting time to remember the words"
+      ],
+      0,
+      "Interpreters must stay calm and accurate under pressure."
+    ],
+    [
+      "I went to the library at nine o'clock, but when I arrived I saw it ___ until ten.",
+      [
+        "didn't open",
+        "doesn't open",
+        "won't open",
+        "won't be opening"
+      ],
+      0,
+      "The library had not opened yet, so the past simple negative is used."
+    ],
+    [
+      "The leaves fell because of the wind. The wind made ___.",
+      [
+        "the leaves fall",
+        "the fall",
+        "the leaves was falling",
+        "the leaves have fallen"
+      ],
+      0,
+      "The causative \"made\" takes an object + base verb: made the leaves fall."
+    ]
+  ]
+}

@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Hifz learning techniques — owner guide</title>
+<style>
+@font-face{font-family:Hanken;src:url('fonts/hanken-grotesk-latin.woff2') format('woff2');font-display:swap}
+@font-face{font-family:Newsreader;src:url('fonts/newsreader-latin.woff2') format('woff2');font-display:swap}
+@font-face{font-family:Plex;src:url('fonts/ibm-plex-mono-400.woff2') format('woff2');font-display:swap}
+:root{--bg:#0b0d1a;--surface:#111424;--surface2:#161a33;--rule:#2c3250;--text:#e9ecf5;--muted:#9aa1b8;--gold:#ffc96b;--hot:#fff4d6;--bad:#ff8d85;--good:#7fd6a4}
+*{box-sizing:border-box}
+html{background:var(--bg);color:var(--text);scroll-behavior:smooth;scrollbar-color:var(--rule) var(--bg)}
+body{margin:0;font-family:Hanken,system-ui,sans-serif;line-height:1.65;background:var(--bg)}
+::selection{background:var(--gold);color:var(--bg)}
+a{color:var(--gold);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+header{padding:64px 0 34px;border-bottom:1px solid var(--rule)}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;overflow-wrap:break-word}
+h1{font-size:clamp(2.6rem,6vw,5.4rem);max-width:14ch;margin:0 0 20px;letter-spacing:-.025em}
+h2{font-size:clamp(1.9rem,3.4vw,3rem);margin:0 0 18px}
+h3{font-size:1.45rem;margin:0 0 8px}
+p{max-width:72ch;margin:0 0 16px}
+.lede{font-size:clamp(1.05rem,2vw,1.3rem);color:var(--muted);max-width:68ch}
+.audit-note{margin-top:24px;color:var(--muted);font-family:Plex,monospace;font-size:.82rem}
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:56px;padding:38px 0 80px}
+main{min-width:0}
+.toc{position:sticky;top:24px;align-self:start;max-width:100%;border-top:1px solid var(--rule);padding-top:14px}
+.toc a{display:block;color:var(--muted);text-decoration:none;padding:6px 0;font-size:.9rem}
+.toc a:hover{color:var(--gold)}
+section{scroll-margin-top:28px;margin-bottom:64px}
+.loop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--rule);margin:28px 0 18px}
+.loop-step{padding:22px 18px;position:relative;background:var(--surface)}
+.loop-step+ .loop-step{border-left:1px solid var(--rule)}
+.loop-step b{display:block;font-family:Newsreader,Georgia,serif;font-size:1.35rem;font-weight:400;margin-bottom:8px}
+.loop-step p{font-size:.9rem;color:var(--muted);margin:0}
+.loop-step .tag{font-family:Plex,monospace;color:var(--gold);font-size:.75rem;display:block;margin-bottom:12px}
+.grades{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.grade{border:1px solid var(--rule);padding:3px 7px;color:var(--muted);font-family:Plex,monospace;font-size:.7rem}
+.grade.good{border-color:var(--gold);color:var(--gold)}
+.grade.easy{border-color:var(--good);color:var(--good)}
+.loop-note{color:var(--muted);font-size:.92rem}
+.evidence-table,.audit-table{width:100%;border-collapse:collapse;font-size:.92rem}
+.evidence-table th,.evidence-table td,.audit-table th,.audit-table td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+.evidence-table th,.audit-table th{color:var(--muted);font-family:Plex,monospace;font-size:.72rem;font-weight:400}
+.evidence-table td:first-child{min-width:180px}
+.strength{white-space:nowrap;font-family:Plex,monospace;font-size:.74rem;color:var(--gold)}
+.strength.moderate{color:var(--muted)}
+.technique{padding:24px 0;border-bottom:1px solid var(--rule)}
+.technique:first-child{border-top:1px solid var(--rule)}
+.technique-grid{display:grid;grid-template-columns:minmax(180px,.75fr) minmax(0,1.5fr);gap:28px}
+.technique p:last-child{margin-bottom:0}
+.label{font-family:Plex,monospace;color:var(--muted);font-size:.74rem;display:block;margin-bottom:8px}
+.callout{border:1px solid var(--rule);background:var(--surface);padding:20px;margin:20px 0}
+.callout p:last-child{margin-bottom:0}
+.callout strong{color:var(--hot)}
+code{font-family:Plex,monospace;font-size:.88em;color:var(--hot)}
+pre{overflow:auto;border:1px solid var(--rule);background:var(--surface);padding:18px;color:var(--text);font-family:Plex,monospace;font-size:.78rem;line-height:1.65}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{padding:9px 0 9px 24px;position:relative;border-bottom:1px solid var(--rule)}
+.checklist li::before{content:"";position:absolute;left:2px;top:18px;width:8px;height:8px;border:1px solid var(--gold);transform:rotate(45deg)}
+.warning{border-color:var(--bad)}
+.warning strong{color:var(--bad)}
+footer{border-top:1px solid var(--rule);padding:28px 0 60px;color:var(--muted);font-size:.9rem}
+.small{font-size:.88rem;color:var(--muted)}
+@media(max-width:900px){.layout{grid-template-columns:1fr;gap:20px}.toc{position:static;display:flex;gap:14px;overflow:auto;padding-bottom:12px}.toc a{white-space:nowrap}.loop{grid-template-columns:1fr 1fr}.loop-step:nth-child(3){border-left:0;border-top:1px solid var(--rule)}.loop-step:nth-child(4){border-top:1px solid var(--rule)}.technique-grid{grid-template-columns:1fr;gap:8px}}
+@media(max-width:620px){.wrap{width:min(100% - 28px,1180px)}header{padding-top:38px}.loop{grid-template-columns:1fr}.loop-step+.loop-step{border-left:0;border-top:1px solid var(--rule)}.split{grid-template-columns:1fr}.evidence-table{display:block;overflow-x:auto}.audit-table{font-size:.8rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>The Hifz learning loop, explained.</h1>
+  <p class="lede">This guide documents the techniques now used in Hifz, why each one was chosen, and where the evidence stops. It is an owner’s field manual, not part of the student website.</p>
+  <div class="audit-note">5,480 source cards · 12 decks · numeric Difficulty 1–5 · FSRS-6 scheduling</div>
+</header>
+<div class="layout">
+<nav class="toc" aria-label="Guide sections">
+  <a href="#loop">The loop</a>
+  <a href="#techniques">Techniques</a>
+  <a href="#scheduler">Scheduler</a>
+  <a href="#cards">Card audit</a>
+  <a href="#sessions">Sessions</a>
+  <a href="#metrics">Metrics</a>
+  <a href="#limits">Limits</a>
+</nav>
+<main>
+<section id="loop">
+  <h2>One card. One honest learning event.</h2>
+  <p>The app no longer treats revealing an answer as evidence of learning. A successful review records what happened, shows corrective feedback, and schedules the next retrieval from the graded result.</p>
+  <div class="loop" role="group" aria-label="Hifz learning loop">
+    <div class="loop-step">
+      <span class="tag">01 · RETRIEVE</span>
+      <b>Prompt, hidden answer</b>
+      <p>Type an optional attempt or explicitly choose “I don’t know.” MCQ, true/false, and matching still require a committed choice.</p>
+    </div>
+    <div class="loop-step">
+      <span class="tag">02 · CORRECT</span>
+      <b>Answer + explanation</b>
+      <p>The canonical answer appears only after reveal. Existing explanations are preserved. Missing ones trigger a Self-explanation prompt rather than invented facts.</p>
+    </div>
+    <div class="loop-step">
+      <span class="tag">03 · GRADE</span>
+      <b>Grade the first attempt</b>
+      <div class="grades" aria-label="Four grades">
+        <span class="grade">Again</span><span class="grade">Hard</span><span class="grade good">Good</span><span class="grade easy">Easy</span>
+      </div>
+      <p>Again means failed. Hard means correct with substantial effort. Good means normal correct recall. Easy means immediate, fluent recall. Interval previews show the consequence.</p>
+    </div>
+    <div class="loop-step">
+      <span class="tag">04 · RETURN</span>
+      <b>FSRS-6 schedules review</b>
+      <p>Difficulty, stability, elapsed time, and rating determine the next interval. A miss returns a few cards later for repair. Same-day success is not called durable mastery.</p>
+    </div>
+  </div>
+  <p class="loop-note"><strong>Evidence strength:</strong> retrieval practice, corrective feedback, and distributed practice have strong support. Exact interface rules such as button count and break length are product choices, not scientific constants.</p>
+</section>
+<section id="techniques">
+  <h2>Techniques used, with their limits.</h2>
+  <table class="evidence-table">
+    <thead><tr><th>Technique</th><th>Evidence strength</th><th>What Hifz does</th></tr></thead>
+    <tbody>
+      <tr><td>Active recall</td><td class="strength">Strong</td><td>Optional typed recall before reveal, with explicit give-up available.</td></tr>
+      <tr><td>Corrective feedback</td><td class="strength">Strong</td><td>Answer, existing explanation, comparison, and Self-explanation fallback.</td></tr>
+      <tr><td>Spaced retrieval</td><td class="strength">Strong</td><td>FSRS-6 expands or shortens intervals from memory state and rating.</td></tr>
+      <tr><td>Interleaving</td><td class="strength moderate">Strong–moderate</td><td>Mixes concepts and difficulty after due status, without putting new cards ahead of overdue work.</td></tr>
+      <tr><td>Self-explanation</td><td class="strength">Strong</td><td>Asks “why is this correct?” when the author supplied no explanation.</td></tr>
+      <tr><td>Desirable difficulty</td><td class="strength moderate">Conditional</td><td>Every card has Difficulty 1–5. Harder is not automatically better; feedback remains mandatory.</td></tr>
+      <tr><td>Habits and breaks</td><td class="strength moderate">Indirect</td><td>Existing forgiving streaks stay. A 40-minute block suggests a 5–10 minute break.</td></tr>
+      <tr><td>Sleep</td><td class="strength">Strong mechanism</td><td>Break guidance explicitly favors sleep over another marathon session.</td></tr>
+      <tr><td>Learning styles</td><td class="strength moderate">Refuted</td><td>No visual/auditory/kinesthetic matching. Text and images are chosen for content and accessibility.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="technique">
+    <div class="technique-grid">
+      <div><h3>Active recall</h3><span class="label">STRONG EVIDENCE</span></div>
+      <div><p>Basic cards allow an optional typed attempt before reveal. Students can reveal without typing or choose an explicit give-up. Recognition cards remain useful for discrimination and misconception checks; they are not presented as equivalent to free recall.</p><p><strong>Limit:</strong> self-grading still requires honesty. The interface reduces that risk by showing any first attempt beside the canonical answer and by preventing an explicit “I don’t know” from becoming Easy.</p></div>
+    </div>
+  </div>
+  <div class="technique">
+    <div class="technique-grid">
+      <div><h3>Corrective feedback</h3><span class="label">STRONG EVIDENCE</span></div>
+      <div><p>Every review reveals the correct answer and any authored explanation. The app keeps the existing 4,803 authored explanations. The other 677 cards receive a Self-explanation prompt instead of fabricated subject facts.</p><p><strong>Limit:</strong> a generic prompt cannot replace a precise correction for a genuinely wrong or ambiguous card. Those cards remain in the human-review audit.</p></div>
+    </div>
+  </div>
+  <div class="technique">
+    <div class="technique-grid">
+      <div><h3>Interleaving</h3><span class="label">STRONG–MODERATE</span></div>
+      <div><p>The queue mixes <code>conceptId</code> groups and Difficulty 1–5 when alternatives exist. It does not mix randomly at the expense of memory: due and lapsed cards always come first, followed by other scheduled work, then a capped set of new cards.</p><p><strong>Limit:</strong> interleaving is not universally better. New concepts still need initial instruction and recognizable problem types.</p></div>
+    </div>
+  </div>
+  <div class="technique">
+    <div class="technique-grid">
+      <div><h3>Self-explanation</h3><span class="label">STRONG EVIDENCE</span></div>
+      <div><p>When no authored explanation exists, Hifz asks the learner to explain why the answer is correct and compare that reasoning with the first attempt. This creates a generative step instead of adding shallow prose to the database.</p><p><strong>Limit:</strong> explanation prompts can overload beginners. They support feedback; they do not replace missing prerequisites.</p></div>
+    </div>
+  </div>
+</section>
+<section id="scheduler">
+  <h2>FSRS-6, not a fixed ladder.</h2>
+  <p>The old 1 / 3 / 8 / 20-day ladder treated every successful answer alike. Hifz now uses FSRS-6 with the official 21 default parameters and a <strong>0.90 desired-retention target</strong>.</p>
+  <div class="split">
+    <div class="callout"><span class="label">MEMORY STATE</span><p><code>stability</code> estimates how slowly recall decays. <code>memoryDifficulty</code> estimates item difficulty on the FSRS 1–10 scale. <code>retrievability</code> is estimated from elapsed time.</p></div>
+    <div class="callout"><span class="label">SEPARATE LABEL</span><p><code>difficulty</code> is the author-facing Difficulty 1–5 label. <code>memoryDifficulty</code> is scheduler state. Keeping them separate prevents a teacher label from corrupting the memory model.</p></div>
+  </div>
+  <pre><code>Again → failed retrieval, immediate repair
+Hard  → correct with substantial effort
+Good  → correct with normal effort
+Easy  → correct, immediate and fluent</code></pre>
+  <p>Auto-graded true/false, MCQ, and matching answers remain server-authoritative: wrong maps to Again and correct maps to Good. A client cannot turn a wrong answer into Easy by sending a forged rating.</p>
+  <h3>What is stored</h3>
+  <ul class="checklist">
+    <li>Compatible schedule fields: misses, due date, interval, repetitions, last review.</li>
+    <li>FSRS-6 state: stability and memoryDifficulty.</li>
+    <li>Append-only <code>db.reviews</code>: rating, correctness, latency, elapsed days, model, and before/after state.</li>
+    <li>Legacy state is migrated lazily by stable card key. Users, shares, streaks, and old progress are preserved.</li>
+  </ul>
+  <p class="small"><strong>Evidence boundary:</strong> FSRS benchmarks measure recall prediction. They do not prove universal long-term learning superiority over SM-2. FSRS-7 and online parameter training were deliberately not added.</p>
+</section>
+<section id="cards">
+  <h2>Every source card was audited.</h2>
+  <p>The audit enriched all <strong>5,480</strong> cards without rewriting their questions, canonical answers, choices, explanations, sections, or stable keys. It is deterministic and safe to rerun.</p>
+  <table class="audit-table">
+    <thead><tr><th>Difficulty</th><th>Cards</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>1,889</td><td>Direct, highly cued recall</td></tr>
+      <tr><td>2</td><td>1,615</td><td>Simple recognition or explanation</td></tr>
+      <tr><td>3</td><td>875</td><td>Standard independent recall</td></tr>
+      <tr><td>4</td><td>725</td><td>Application, lists, or harder discrimination</td></tr>
+      <tr><td>5</td><td>376</td><td>Multi-step or easily confused material</td></tr>
+    </tbody>
+  </table>
+  <div class="callout"><span class="label">EACH CARD NOW CARRIES</span><p><code>difficulty</code>, <code>conceptId</code>, <code>retrieval</code> (recall / recognition / discrimination), and <code>promptKind</code> (fact / explanation / application / procedure / list).</p></div>
+  <p>The runtime migration preserved <strong>5,997 cards across 15 decks</strong>, all users, shares, and study progress. It enriched <strong>5,462</strong> title/key matches. Eighteen source exam cards are absent from the runtime snapshot; the migration did not insert, delete, or rewrite them.</p>
+  <p class="small">The audit also found 38 duplicate-prompt flags and 677 cards without an authored explanation. These are review signals, not automatic proof of a bad card.</p>
+</section>
+<section id="verification">
+  <h2>What was actually verified.</h2>
+  <p>The claims above are checked, not assumed. On 2026-12-17 the removal regression subset ran <strong>6 tests: 6 pass, 0 fail</strong>. The last green full root suite ran <strong>83 tests: 83 pass, 0 fail</strong>. These checks cover scheduler boundaries, answer secrecy, retrieval timing, four-grade grading, sharing, and data preservation.</p>
+  <ul class="checklist">
+    <li><strong>Source audit:</strong> 5,480 cards across 12 decks, valid difficulty 1–5, stable keys, idempotent on a second pass.</li>
+    <li><strong>Runtime check:</strong> 5,997 cards across 15 decks preserved; 5,462 source matches enriched; users, shares, and study progress unchanged.</li>
+    <li><strong>Live HTTP flow:</strong> owner and recipient prompts carried no answers, blank reveal did not schedule a card, explicit “I don’t know” revealed the answer, self-graded Again persisted, correct MCQ forced Good, and FSRS state plus the review log survived a server restart.</li>
+  </ul>
+  <p class="small">Not verified: the factual accuracy of every authored answer, long-term retention gains, or exam outcomes. Those require subject review and real learners over time.</p>
+</section>
+<section id="sessions">
+  <h2>Sustainable sessions and Backlog recovery.</h2>
+  <div class="split">
+    <div>
+      <h3>Normal order</h3>
+      <ul class="checklist">
+        <li>Due and lapsed cards first.</li>
+        <li>Other scheduled work next.</li>
+        <li>Up to 10 new cards after that.</li>
+        <li>Concept and difficulty mixing within those bounds.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Major Backlog</h3>
+      <ul class="checklist">
+        <li>At 50 or more due cards, new cards stop.</li>
+        <li>History is never reset to hide the queue.</li>
+        <li>Misses return a few cards later for repair.</li>
+        <li>Continue in bounded sessions instead of one marathon.</li>
+      </ul>
+    </div>
+  </div>
+  <p>After 40 minutes of focused study, Hifz suggests a <strong>5–10 minute break</strong>. The learner chooses when to resume. The break is not a punishment or lockout.</p>
+  <p><strong>Sleep:</strong> the guide and session copy explicitly favor sleep over extra reviews. Hifz does not pretend to track sleep or prescribe an exact bedtime.</p>
+</section>
+<section id="metrics">
+  <h2>Measure learning, not button presses.</h2>
+  <p>The summary shows <strong>First-attempt recall</strong>, correct and missed cards, and average retrieval time. These metrics describe retrieval outcomes without treating a streak as proof.</p>
+  <div class="split">
+    <div class="callout"><span class="label">USEFUL</span><p>First-attempt accuracy, delayed recall, lapse rate, response latency, and exam-style transfer.</p></div>
+    <div class="callout"><span class="label">NOT PROOF</span><p>Cards opened, same-day repetitions, time spent, progress bars, or a long streak. Those can describe activity without proving durable memory.</p></div>
+  </div>
+</section>
+<section id="limits">
+  <h2>What “better” does not mean.</h2>
+  <div class="callout warning"><strong>This system is not a guarantee of perfect learning.</strong><p>It implements well-supported techniques and verifies their behavior. It cannot guarantee retention, exam marks, motivation, or that every authored fact is correct.</p></div>
+  <ul class="checklist">
+    <li><strong>Content:</strong> the audit did not independently verify all 5,480 answers. Duplicate prompts and ambiguous cards still need subject review.</li>
+    <li><strong>Difficulty:</strong> 1–5 is a cognitive-demand label derived from existing labels, card type, prompt kind, and answer complexity. It is not a validated psychometric score.</li>
+    <li><strong>Scheduling:</strong> FSRS-6 is a model, not a promise. Defaults can be tuned later from real review history.</li>
+    <li><strong>Product defaults:</strong> 10 new cards, a 50-card Backlog threshold, and a 40-minute focus block are starting points, not scientific constants.</li>
+    <li><strong>Mnemonics:</strong> no mnemonic was fabricated for a card. Self-explanation is used where it is meaningful; arbitrary imagery is not forced everywhere.</li>
+    <li><strong>Learning styles:</strong> matching instruction to a preferred style is not implemented because credible evidence does not support it.</li>
+  </ul>
+  <p>Read the full evidence report with formulas and citations in <a href="Hifz-learning-evidence-report.md">Hifz-learning-evidence-report.md</a>. The machine-readable audit is in <a href="docs/card-learning-audit.json">docs/card-learning-audit.json</a>.</p>
+</section>
+</main>
+</div>
+<footer>
+  <p>Hifz learning techniques · Owner guide · Standalone file, intentionally absent from student navigation.</p>
+</footer>
+</div>
+</body>
+</html>

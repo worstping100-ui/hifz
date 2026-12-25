@@ -1,0 +1,23 @@
+{
+  "name": "default-project",
+  "version": "1.0.0",
+  "description": "A small flashcard app for building decks, sharing them with students, and studying online. Decks live on your server, accounts control access, and answers are only sent after a student commits to an answer.",
+  "main": "app.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@astryxdesign/cli": "^0.7.27",
+    "@astryxdesign/core": "^0.7.27",
+    "@astryxdesign/theme-neutral": "^0.7.27",
+    "@stylexjs/stylex": "^0.19.2"
+  }
+}
