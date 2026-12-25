@@ -497,7 +497,10 @@
     const wrap = input.closest('label');
     if (wrap) return wrap;
     if (input.id) {
-      const escaped = window.CSS && CSS.escape ? CSS.escape(input.id) : input.id.replace(/"/g, '\\"');
+      const escaped = window.CSS && CSS.escape ? CSS.escape(input.id) : String(input.id).replace(/[\0-\x1F\x7F]|^-?\d|^-$|[^\w-]/g, function (ch, idx) {
+        if (ch === '\0') return '\uFFFD';
+        return '\\' + ch.charCodeAt(0).toString(16) + ' ';
+      });
       return document.querySelector('label[for="' + escaped + '"]');
     }
     return null;
