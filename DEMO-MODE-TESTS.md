@@ -12,7 +12,7 @@ Run `node server.js` (not a static build) and open the app at `http://127.0.0.1:
 
 ## Study limits
 
-- [ ] Only the first two chapters (in declared order) and the newest past exam (by leading four-digit year) can be started. Deck rows show `unlocked of total` cards. The banner's **Study due** button and the due/hard/shuffle/all-study actions contain only unlocked cards.
+- [ ] Only the first two chapters (in declared order) and the newest past exam (by leading four-digit year) can be started. Deck rows show `unlocked of total` cards. The banner's **Study due** button and the due/all-study actions contain only unlocked cards.
 - [ ] Reordering chapters or adding a new exam changes the unlocked slice on the next read; no restart is needed.
 - [ ] A deck with `demo: { chapters: 1, exams: 2 }` honors its own limits. A card with `demoFree: true` unlocks its whole chapter beyond the limit.
 - [ ] Finishing a session shows the end-of-demo screen with the day count and a sign-up button.

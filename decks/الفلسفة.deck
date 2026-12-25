@@ -3,6 +3,7 @@
   "version": 1,
   "title": "الفلسفة",
   "subject": "الفلسفة",
+  "track": "literary",
   "author": "hifzflashcards@gmail.com",
   "description": "بطاقات مراجعة من كتاب الفلسفة — ثلاثة وعشرون فصلًا في القيم والخير والأخلاق والحرية والدين والجمال والفن والمنطق.",
   "deckVersion": 1,
@@ -36,7 +37,7 @@
   ],
   "examSections": [],
   "cardCount": 353,
-  "exportedAt": "2026-12-22T01:31:25.068Z",
+  "exportedAt": "2026-12-25T15:14:58.358Z",
   "cards": [
     {
       "key": "ddc5dc7a5e4d44dc39711cdeb92081e6",

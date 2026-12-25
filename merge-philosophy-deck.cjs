@@ -17,6 +17,7 @@ const mdFile = 'C:\\Users\\LONGO\\Downloads\\philosophy_flashcards.md';
 
 const TITLE = 'الفلسفة';
 const SUBJECT = 'الفلسفة';
+const TRACK = 'literary';
 const OWNER_EMAIL = 'hifzflashcards@gmail.com';
 const ORDINALS = [
   'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن', 'التاسع', 'العاشر',
@@ -86,6 +87,7 @@ let deck = db.decks.find((d) => d.title === TITLE && d.ownerId === owner.id);
 if (deck) {
   deck.cards = cards;
   deck.sections = sections;
+  deck.track = TRACK;
   deck.updatedAt = now;
 } else {
   deck = {
@@ -94,6 +96,7 @@ if (deck) {
     sharedWith: [],
     title: TITLE,
     subject: SUBJECT,
+    track: TRACK,
     author: OWNER_EMAIL,
     description: 'بطاقات مراجعة من كتاب الفلسفة — ثلاثة وعشرون فصلًا في القيم والخير والأخلاق والحرية والدين والجمال والفن والمنطق.',
     deckVersion: 1,
@@ -121,6 +124,7 @@ const out = {
   version: 1,
   title: deck.title,
   subject: deck.subject,
+  track: deck.track,
   author: deck.author,
   description: deck.description,
   deckVersion: deck.deckVersion,

@@ -1016,7 +1016,6 @@ function deckForClient(deck, viewer) {
     cardCount: cards.length,
     missedCount: states.filter((s) => s.misses > 0).length,
     dueCount: states.filter((s) => s.due !== null && s.due <= now()).length,
-    hardCount: cards.filter((c) => (parseInt(c.difficulty, 10) || (c.level === 'hard' ? 5 : 3)) >= 4).length,
     updatedAt: deck.updatedAt,
   };
   if (guest) {

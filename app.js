@@ -141,9 +141,13 @@
     return deckSections(deck).find((s) => s.toLowerCase() === want) || '';
   }
 
-  const DEFAULT_PREFS = { shuffle: true, lang: 'en', theme: 'gold', role: 'student', track: 'science' };
+  const DEFAULT_PREFS = { lang: 'ar', theme: 'gold', role: 'student', track: 'science' };
   function normalizePrefs(prefs) {
-    const out = Object.assign({}, DEFAULT_PREFS, prefs);
+    const src = prefs && typeof prefs === 'object' ? prefs : {};
+    const out = {};
+    Object.keys(DEFAULT_PREFS).forEach((key) => {
+      out[key] = src[key] === undefined ? DEFAULT_PREFS[key] : src[key];
+    });
     out.track = out.track === 'literary' ? 'literary' : 'science';
     return out;
   }
@@ -327,7 +331,6 @@
   // dock filters. Cleared whenever a deck is opened.
   let pickPath = 'chapters';
   const pickSel = new Set();
-  let pickHard = false;
   // Full-page card manager: scope, filters, bulk selection. Set on entry.
   let manage = null;
   // Last deleted card(s), kept until the next delete so Undo can restore them.
@@ -444,7 +447,6 @@
     "Study": "ادرس",
     "Study {n}": "ادرس {n}",
     "Due {n}": "للمراجعة: {n}",
-    "Hard {n}": "صعبة: {n}",
     "+ Card": "+ بطاقة",
     "This deck is empty": "هذه الحزمة فارغة",
     "Add your first card, or create a folder first to keep the deck organised.": "أضف بطاقتك الأولى، أو أنشئ مجلداً أولاً لتنظيم الحزمة.",
@@ -457,7 +459,6 @@
     "Edit details": "تعديل التفاصيل",
     "Delete deck": "حذف الحزمة",
     "What’s new in v{n}": "ما الجديد في الإصدار {n}",
-    "Shuffle card order": "خلط ترتيب البطاقات",
     "Study all {n} cards": "ادرس كل البطاقات ({n})",
     "Study all 1 card": "ادرس البطاقة الوحيدة",
     "Study due ({n})": "ادرس ما للمراجعة ({n})",
@@ -470,9 +471,6 @@
     "Consolidation": "تثبيت",
     "Last review": "مراجعة أخيرة",
     "Only the cards the schedule says to review now": "فقط البطاقات التي يقول الجدول إنها للمراجعة الآن",
-    "Study hard": "ادرس الصعبة",
-    "Study hard ({n})": "ادرس الصعبة ({n})",
-    "Only the cards marked as hard": "فقط البطاقات المعلَّمة كصعبة",
     "{n} cards still marked as missed. They come back right away until you get them right — and every correct answer spaces the next review further out.": "ما زالت {n} بطاقات معلَّمة كغير محفوظة. تعود فوراً حتى تصيبها — وكل إجابة صحيحة تُبعد المراجعة التالية أكثر.",
     "{n} card still marked as missed. It comes back right away until you get it right — and every correct answer spaces the next review further out.": "ما زالت بطاقة واحدة معلَّمة كغير محفوظة. تعود فوراً حتى تصيبها — وكل إجابة صحيحة تُبعد المراجعة التالية أكثر.",
     "Open a folder to see its cards, or study just that part.": "افتح مجلداً لترى بطاقاته، أو ادرس ذلك الجزء فقط.",
@@ -493,14 +491,10 @@
     "Select all": "تحديد الكل",
     "Cancel all": "إلغاء الكل",
     "Clear": "مسح",
-    "Shuffle": "خلط",
-    "Hard cards only": "البطاقات الصعبة فقط",
     "Start studying": "ابدأ الدراسة",
     "Manage cards": "إدارة البطاقات",
     "lessons": "دروس",
     "lesson": "درس",
-    "marked hard": "معلَّمة كصعبة",
-    "hard": "صعبة",
     "questions": "أسئلة",
     "{n} chapters · {m} cards": "{n} فصول · {m} بطاقة",
     "{n} years · {m} questions": "{n} سنوات · {m} سؤالاً",
@@ -567,7 +561,6 @@
     "Choose the right answer": "اختر الإجابة الصحيحة",
     "List · name {n}": "قائمة · اذكر {n}",
     "· due only": "· للمراجعة فقط",
-    "· hard only": "· الصعبة فقط",
     "Exit": "خروج",
     "Card {a} of {b} · {label}": "بطاقة {a} من {b} · {label}",
     "Your list": "قائمتك",
@@ -686,8 +679,6 @@
     "No cards outside a folder": "لا توجد بطاقات خارج المجلدات",
     "Nothing is due right now": "لا شيء للمراجعة الآن",
     "Nothing is due in {x} right now": "لا شيء للمراجعة في {x} الآن",
-    "No cards are marked hard yet": "لا توجد بطاقات معلَّمة كصعبة بعد",
-    "No hard cards in {x} yet": "لا توجد بطاقات صعبة في {x} بعد",
     "the No folder group": "مجموعة «بدون مجلد»",
     "Could not show the answer": "تعذر عرض الإجابة",
     "Could not check the answer": "تعذر التحقق من الإجابة",
@@ -930,7 +921,6 @@
     "about {m} minutes": "حوالي {m} دقيقة",
     "about 1 minute": "حوالي دقيقة واحدة",
     "Start studying": "ابدأ الدراسة",
-    "Start review": "ابدأ المراجعة",
     "First step": "أول خطوة",
     "You haven’t studied any deck yet": "لم تدرس أي حزمة بعد",
     "{name} is ready now. Start with it, then try whatever you like.": "{name} جاهزة الآن. ابدأ منها، ثم جرّب ما تريد.",
@@ -1306,8 +1296,7 @@
         chapterCount: folders.n,
         examCount: folders.m,
         missedCount: d.cards.filter((c) => c.misses > 0).length,
-        dueCount: d.cards.filter(dueNow).length,
-        hardCount: d.cards.filter((c) => cardDifficulty(c) >= 4).length
+        dueCount: d.cards.filter(dueNow).length
       };
     });
   }
@@ -2539,7 +2528,6 @@
     return `
       <section class="view apple-home" dir="${dir}">
         <div class="home-actions">
-          <button class="home-start" type="button" data-action="study-all-due">${t('Start review')}</button>
           <div class="track-switch home-track" role="radiogroup" aria-label="${esc(t('Study track'))}">
             <button class="track-btn${track === 'science' ? ' on' : ''}" type="button" role="radio" aria-checked="${track === 'science'}" data-action="set-track" data-track="science">${t('Science')}</button>
             <button class="track-btn${track === 'literary' ? ' on' : ''}" type="button" role="radio" aria-checked="${track === 'literary'}" data-action="set-track" data-track="literary">${t('Literary')}</button>
@@ -2570,7 +2558,6 @@
       btn.disabled = unavailable;
       btn.setAttribute('aria-label', `${t('Review due cards')}: ${total}`);
     }
-    document.querySelectorAll('.home-start').forEach((b) => { b.disabled = unavailable; });
   }
 
   const motionReduced = () => !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -2898,7 +2885,6 @@
       const key = collapseKey || ((isExam ? 'exam:' : 'section:') + title.toLowerCase());
       const collapsed = collapsedSections.has(key);
       const due = cards.filter(dueNow).length;
-      const hard = cards.filter((c) => cardDifficulty(c) >= 4).length;
       // The "No folder" panel is not a real folder, so its study buttons have to
       // select the cards without a section instead of filtering by its title.
       const uncat = uncategorized ? ' data-uncategorized="1"' : '';
@@ -2907,7 +2893,6 @@
       const panelTitle = uncategorized ? t('No folder') : title;
       const studyAction = isExam ? 'study-exam-section' : 'study-section';
       const dueAction = isExam ? 'study-exam-section-due' : 'study-section-due';
-      const hardAction = isExam ? 'study-exam-section-hard' : 'study-section-hard';
       const manageKind = uncategorized ? (isExam ? 'examunfiled' : 'unfiled') : (isExam ? 'examyear' : 'section');
       return `
         <section class="folder${collapsed ? ' collapsed' : ''}">
@@ -2923,7 +2908,6 @@
                 ${t('Study {n}', { n: cards.length })}
               </button>
               ${due ? `<button class="btn btn-sm" type="button" data-action="${dueAction}" data-section="${attr}"${uncat}>${t('Due {n}', { n: due })}</button>` : ''}
-              ${hard ? `<button class="btn btn-sm" type="button" data-action="${hardAction}" data-section="${attr}"${uncat}>${t('Hard {n}', { n: hard })}</button>` : ''}
               ${editable ? `<button class="btn btn-sm btn-ghost" type="button" data-action="open-manage" data-kind="${manageKind}" data-name="${attr}">${t('Manage')}</button>` : ''}
               ${editable ? `<button class="btn btn-sm btn-ghost" type="button" data-action="add-card" data-section="${attr}"${uncat}${exam}>${t('+ Card')}</button>` : ''}
               ${editable && !uncategorized ? `<button class="btn btn-sm btn-ghost btn-danger" type="button" data-action="${isExam ? 'delete-exam-folder' : 'delete-folder'}" data-section="${attr}">${t('Delete folder')}</button>` : ''}
@@ -3079,7 +3063,6 @@
     const pickRows = groups.map((s) => {
       const cards = pathCards.filter((c) => cardSection(c).toLowerCase() === s.toLowerCase());
       const studied = cards.filter((c) => (c.reps || 0) > 0).length;
-      const hard = cards.filter((c) => cardDifficulty(c) >= 4).length;
       const due = cards.filter(dueNow).length;
       const checked = pickSel.has(s.toLowerCase());
       const title = s ? esc(s) : t(hasFolders ? 'No folder' : 'All cards');
@@ -3090,7 +3073,7 @@
             <span class="pick-check" aria-hidden="true"><svg viewBox="0 0 42 42"><circle cx="21" cy="21" r="19.5"/><path d="M12.5 21.5l5.6 5.6L29.5 15"/></svg></span>
             <span class="pick-info">
               <span class="pick-title${hasArabic(title) ? ' is-ar' : ''}"><bdi>${title}</bdi></span>
-              <span class="pick-sub">${studied} / ${cards.length} ${word}${hard ? ' \u00b7 ' + hard + ' ' + t('hard') : ''}</span>
+              <span class="pick-sub">${studied} / ${cards.length} ${word}</span>
               <span class="pick-bar" aria-hidden="true"><i style="width:${cards.length ? Math.round(studied * 100 / cards.length) : 0}%"></i></span>
             </span>
           </button>
@@ -3141,23 +3124,7 @@
       : '';
 
     const panel = n
-      ? `<div class="pick-options">
-           <label class="pick-switch">
-             <span class="pick-switch-label">${t('Shuffle')}</span>
-             <span class="pick-switch-ui">
-               <input type="checkbox" role="switch" data-action="pick-opt" data-opt="shuffle" ${state.prefs.shuffle ? 'checked' : ''} />
-               <span class="pick-switch-track" aria-hidden="true"></span>
-             </span>
-           </label>
-           <label class="pick-switch">
-             <span class="pick-switch-label">${t('Hard cards only')}</span>
-             <span class="pick-switch-ui">
-               <input type="checkbox" role="switch" data-action="pick-opt" data-opt="hard" ${pickHard ? 'checked' : ''} />
-               <span class="pick-switch-track" aria-hidden="true"></span>
-             </span>
-           </label>
-         </div>
-         <div class="pick-toolbar">
+      ? `<div class="pick-toolbar">
            <p>${toolbarText}</p>
            <div class="pick-links">
              <button class="pick-toggle-all" type="button" data-action="pick-select-all" data-all="${allPicked}" aria-pressed="${allPicked}" aria-label="${t(allPicked ? 'Cancel all' : 'Select all')}"${groups.length ? '' : ' disabled'}>
@@ -3207,13 +3174,12 @@
   function pickDockHtml(deck) {
     const isExamPath = pickPath === 'exam';
     const selCards = deck.cards.filter((c) => (isExamPath ? !!c.exam : !c.exam) && pickSel.has(cardSection(c).toLowerCase()));
-    const startCards = selCards.filter((c) => !pickHard || cardDifficulty(c) >= 4);
     return `<div class="pick-dock${selCards.length ? ' is-on' : ''}" data-count="${selCards.length}">
       <div class="pick-dock-in">
         <div class="pick-sum">
           <b>${selCards.length ? t(selCards.length === 1 ? '{n} card selected' : '{n} cards selected', { n: selCards.length }) : t('Nothing selected')}</b>
         </div>
-        <button class="pick-start" type="button" data-action="pick-start" ${startCards.length ? '' : 'disabled'}>${t('Start studying')}</button>
+        <button class="pick-start" type="button" data-action="pick-start" ${selCards.length ? '' : 'disabled'}>${t('Start studying')}</button>
       </div>
     </div>`;
   }
@@ -3230,7 +3196,6 @@
     if (!dock || !deck) return;
     const isExamPath = pickPath === 'exam';
     const selCards = deck.cards.filter((c) => (isExamPath ? !!c.exam : !c.exam) && pickSel.has(cardSection(c).toLowerCase()));
-    const startCards = selCards.filter((c) => !pickHard || cardDifficulty(c) >= 4);
     dock.classList.toggle('is-on', selCards.length > 0);
     if (selCards.length && dock.dataset.count !== String(selCards.length)) {
       const inner = dock.querySelector('.pick-dock-in');
@@ -3246,7 +3211,7 @@
       sum.innerHTML = `<b>${selCards.length ? t(selCards.length === 1 ? '{n} card selected' : '{n} cards selected', { n: selCards.length }) : t('Nothing selected')}</b>`;
     }
     const start = dock.querySelector('.pick-start');
-    if (start) start.disabled = !startCards.length;
+    if (start) start.disabled = !selCards.length;
     const groups = pickGroups(deck).map((s) => s.toLowerCase());
     const allOn = groups.length > 0 && groups.every((s) => pickSel.has(s));
     const toggleAll = document.querySelector('.pick-toggle-all');
@@ -3308,7 +3273,6 @@
     return deck.cards.filter((c) => {
       if (exam ? !c.exam : c.exam) return false;
       if (!pickSel.has(cardSection(c).toLowerCase())) return false;
-      if (pickHard && cardDifficulty(c) < 4) return false;
       return true;
     });
   }
@@ -3815,9 +3779,7 @@
     metaLabel += ' \u00b7 ' + t('Level {n}/5', { n: cardDifficulty(card) });
     if (study.section) metaLabel += ' \u00b7 ' + esc(study.section);
     if (study.scope === 'due') metaLabel += ' ' + t('· due only');
-    if (study.scope === 'hard') metaLabel += ' ' + t('· hard only');
     if (study.scope === 'exam') metaLabel += ' ' + t('· exam');
-    if (study.scope === 'exam-hard') metaLabel += ' ' + t('· exam') + ' ' + t('· hard only');
 
     return `
       <section class="view study-view sheet-view review-deal">
@@ -4640,15 +4602,13 @@
 
   /**
    * Session order: what the schedule says to review now comes first, oldest due
-   * first. Shuffling (when on) only mixes within each group, so a cram pass
-   * still starts with the cards that need it most.
+   * first, then scheduled, then new.
    */
   function orderStudyCards(cards, newLimit) {
     return HifzLearning.buildQueue(cards, {
       now: Date.now(),
       newLimit: newLimit || 10,
-      backlogThreshold: 50,
-      shuffle: state.prefs.shuffle ? shuffled : undefined
+      backlogThreshold: 50
     });
   }
 
@@ -4806,8 +4766,8 @@
     if (!session.user && !isGuest()) { toast(t('Sign in to study')); openAuth('login'); return false; }
     if (!session.online) { toast(t('Studying needs the server connection')); return false; }
 
-    // A selected section limits every kind of session: all cards, due only, or
-    // hard only. The deck list still holds the authoritative section list.
+    // A selected section limits every kind of session: all cards or due only.
+    // The deck list still holds the authoritative section list.
     const section = selectedSection(deck);
 
     let data;
@@ -5708,17 +5668,17 @@
   const NEEDS_AUTH = new Set([
     'new-deck', 'open-deck', 'add-card', 'edit-card', 'delete-card', 'new-folder',
     'rename-deck', 'edit-deck', 'delete-deck',
-    'study', 'study-due', 'study-hard', 'study-section', 'study-section-due',
-    'study-section-hard', 'retry-missed', 'restart-deck', 'resume-study',
+    'study', 'study-due', 'study-section', 'study-section-due',
+    'retry-missed', 'restart-deck', 'resume-study',
     'open-manage', 'manage-bulk-delete', 'delete-folder', 'delete-exam-folder'
   ]);
 
   // Guests may browse and study the demo slice, switch track, and back up their own progress.
   const GUEST_OK = new Set([
-    'open-deck', 'set-track', 'study', 'study-due', 'study-hard', 'study-section',
-    'study-section-due', 'study-section-hard', 'study-exam-section',
-    'study-exam-section-due', 'study-exam-section-hard', 'pick-path', 'pick-row',
-    'pick-select-all', 'pick-start', 'pick-opt',
+    'open-deck', 'set-track', 'study', 'study-due', 'study-section',
+    'study-section-due', 'study-exam-section',
+    'study-exam-section-due', 'pick-path', 'pick-row',
+    'pick-select-all', 'pick-start',
     'study-pick-section', 'retry-missed', 'restart-deck', 'resume-study'
   ]);
 
@@ -6146,7 +6106,6 @@
         examFolderOpen = false;
         pickPath = 'chapters';
         pickSel.clear();
-        pickHard = false;
         manage = null;
         const savedResume = loadStudyResume();
         if (deck && savedResume && savedResume.deckId === deck.id &&
@@ -6458,24 +6417,12 @@
         break;
       }
 
-      case 'pick-opt': {
-        const opt = el.getAttribute('data-opt');
-        if (opt === 'shuffle') {
-          state.prefs.shuffle = el.checked;
-          saveState();
-        } else if (opt === 'hard') {
-          pickHard = el.checked;
-          syncPickDock(deck);
-        }
-        break;
-      }
-
       case 'pick-start': {
         if (!deck) break;
         const keys = pickCards(deck).map((c) => c.key || c.id);
         if (!keys.length) { toast(t('Tick what you want to study')); break; }
         activeSection = '';
-        startStudy(deck, keys, pickPath === 'exam' ? (pickHard ? 'exam-hard' : 'exam') : (pickHard ? 'hard' : 'all'));
+        startStudy(deck, keys, pickPath === 'exam' ? 'exam' : 'all');
         break;
       }
 
@@ -6517,19 +6464,6 @@
         break;
       }
 
-      case 'study-exam-section-hard': {
-        if (!deck) break;
-        const section = cleanSectionName(el.getAttribute('data-section'));
-        const uncat = el.getAttribute('data-uncategorized') === '1';
-        activeSection = '';
-        const keys = deck.cards
-          .filter((c) => c.exam && (uncat ? !cardSection(c) : cardSection(c).toLowerCase() === section.toLowerCase()) && cardDifficulty(c) >= 4)
-          .map((c) => c.key || c.id);
-        if (keys.length) startStudy(deck, keys, 'hard');
-        else toast(t('No hard cards in {x} yet', { x: uncat ? t('the No folder group') : section }));
-        break;
-      }
-
       case 'study-due': {
         if (!deck) break;
         activeSection = '';
@@ -6552,31 +6486,6 @@
           .map((c) => c.key || c.id);
         if (keys.length) startStudy(deck, keys, 'due');
         else toast(t('Nothing is due in {x} right now', { x: uncat ? t('the No folder group') : section }));
-        break;
-      }
-
-      case 'study-hard': {
-        if (!deck) break;
-        activeSection = '';
-        const keys = deck.cards
-          .filter((c) => cardDifficulty(c) >= 4)
-          .map((c) => c.key || c.id);
-        if (keys.length) startStudy(deck, keys, 'hard');
-        else toast(t('No cards are marked hard yet'));
-        break;
-      }
-
-      case 'study-section-hard': {
-        if (!deck) break;
-        const section = cleanSectionName(el.getAttribute('data-section'));
-        if (!section) break;
-        const uncat = el.getAttribute('data-uncategorized') === '1';
-        activeSection = uncat ? '' : section;
-        const keys = deck.cards
-          .filter((c) => (uncat ? !c.exam && !cardSection(c) : !c.exam && inSection(c, section)) && cardDifficulty(c) >= 4)
-          .map((c) => c.key || c.id);
-        if (keys.length) startStudy(deck, keys, 'hard');
-        else toast(t('No hard cards in {x} yet', { x: uncat ? t('the No folder group') : section }));
         break;
       }
 
@@ -6830,10 +6739,6 @@
       }
       return;
     }
-    const el = e.target.closest('[data-action="toggle-shuffle"]');
-    if (!el) return;
-    state.prefs.shuffle = el.checked;
-    saveState();
   });
 
   document.addEventListener('input', (e) => {

@@ -18,7 +18,7 @@ Documentation lives in four places: this file for the product and operations, [`
 - **The owner holds the full deck.** Decks belong to the account that made them. Owners can edit, delete, and download a full library backup. There is no per-deck export button in the current app; `allowExport` is still stored on decks but no control uses it.
 - **There is no sharing in the current app.** A deck is never sent from one account to another. The `shares` array in `db.json` is legacy data from an earlier build, and no share route exists today. Getting a deck into another account means a backup/import or creating that account on your server.
 - **Guests get prompts only.** In Demo Mode, cards arrive without answers, correct indexes, or list items. The server grades true/false, multiple choice and match, and reveals the rest only after the guest commits.
-- **Decks can be split into folders.** Cards can be grouped into books or units ("English Book 1"), each folder can be studied on its own, and study can be narrowed further to hard cards only.
+- **Decks can be split into folders.** Cards can be grouped into books or units ("English Book 1"), and each folder can be studied on its own.
 - **Signing out does not delete the library.** The device keeps deck names, counts, and due counts so the locked screen is useful. Card content is not stored on the device.
 - **Honest limit.** A library backup contains full cards and answers. Once that file leaves the server, the person holding it has everything. Account access controls the server, not the file.
 - **Guest Demo Mode.** With a live server and no account, every deck is visible. Only the first two chapters and the newest past exam in each deck can be studied. Locked folders stay visible with their real card counts; locked card content never leaves the server. Guest answers are graded on the server but the schedule is kept in this browser (`flashcards.demo.v1`) and merged into an account on sign-up or login. See [Demo Mode](#demo-mode).
@@ -235,16 +235,16 @@ On 2026-12-23 the source verifier fails: at least one card's enrichment is not i
 A deck can group its cards into folders, such as **English Book 1**, **English Book 2**, or **Unit 3**. Each folder is a panel in the deck screen with its own cards, its own card count, and its own controls:
 
 ```
-▾ 📁 English Book 1   12    [ Study 12 ] [ Due 2 ] [ Hard 3 ] [ + Card ]
+▾ 📁 English Book 1   12    [ Study 12 ] [ Due 2 ] [ + Card ]
    ...the cards in this folder...
 ▾ 📁 English Book 2   12    [ Study 12 ] [ + Card ]
    ...the cards in this folder...
 ```
 
 - **Study 12** studies only that folder. A student can work through one book without being shown the rest of the deck.
-- **Due** and **Hard** inside a folder only queue that folder's cards.
+- **Due** inside a folder only queues that folder's cards.
 - The folder header collapses and expands its cards, so a long deck stays short.
-- The study bar at the top still studies the **whole deck** (all cards, due, or hard).
+- The study bar at the top still studies the **whole deck** (all cards or due).
 - Folders are shown even when empty, so you can create the structure first and fill it later.
 - Cards with no folder appear last in a **No folder** panel.
 - Owners can move a card to another folder from its card row without opening the editor. The card editor has a **Folder** field too.

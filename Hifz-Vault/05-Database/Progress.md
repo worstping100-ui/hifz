@@ -65,7 +65,6 @@ Illustrative row shape (values are placeholders):
 
 - `missedCount` counts rows with `misses > 0`.
 - `dueCount` counts rows with `due !== null && due <= now()`.
-- `hardCount` is separate: it counts cards whose authored difficulty is 4 or 5.
 - The client recomputes its own due counts from the card fields instead of copying the server's counters.
 
 ## Related

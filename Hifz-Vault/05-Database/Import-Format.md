@@ -40,7 +40,7 @@ Anything that is not valid JSON is rejected with `That file is not valid JSON`. 
   "version": 1,
   "exportedAt": "2026-12-23T12:00:00.000Z",
   "note": "Hifz preview backup. Restores only into the preview server.",
-  "prefs": { "shuffle": true, "lang": "en", "theme": "gold", "role": "student" },
+  "prefs": { "lang": "en", "theme": "gold", "role": "student" },
   "decks": [
     {
       "format": "flashcards.deck",

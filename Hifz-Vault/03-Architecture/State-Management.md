@@ -18,7 +18,7 @@ All keys are defined at the top of `app.js`.
 | `flashcards.resume.v1` | In-progress session, card keys only | `saveStudyResume()` |
 | `flashcards.v1` | Legacy deck store, migrated once | `migrateLegacyDecks()` |
 
-- `prefs` defaults to `{ shuffle: true, lang: 'en', theme: 'gold', role: 'student' }`.
+- `prefs` defaults to `{ lang: 'en', theme: 'gold', role: 'student' }`.
 - `cache` holds deck summaries built by `cacheSummaries()`: names and counts, no card text, answers or history.
 - The resume record holds `deckId`, `deckName`, `scope`, `section`, `index`, `cards` (keys), `known`, `missed`, `marks`, `reviews`, `streak`, `bestStreak` and `breakShown`. It never holds card text or answers.
 

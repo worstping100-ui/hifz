@@ -90,7 +90,7 @@ The app shell is a centered column with equal edges. The top bar carries the sta
 **Home.** `viewDecksHome()` renders one question first: what is due today.
 - Phone and tablet: one column. The due panel comes first, then the deck register, two tiles per row.
 - 768px and wider: a two-column grid. Deck tiles take the left 65fr, the due panel sits on the right 35fr, and the group heading spans the top.
-- Due panel: mono eyebrow, a 38px outlined star, the due figure in Newsreader, `Cards` with an italic "about N minutes", a gold meter, and a gold **Start review** button.
+- Due panel: mono eyebrow, a 38px outlined star, the due figure in Newsreader, and `Cards` with an italic "about N minutes". The top bar due button starts the review.
 - No study history yet: the due panel becomes a first-step panel naming one deck and a `Start with {name}` button.
 - The dated week strip and the six stages live in the streak dialog and on the Streak page, not on Home.
 

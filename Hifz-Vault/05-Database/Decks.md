@@ -36,7 +36,7 @@ Legacy fields may still sit on old rows: `createdAt` appears on 8 of 19 decks in
 
 `deckForClient(deck, viewer)` returns:
 
-`id`, `ownerId`, `name`, `subject`, `author`, `description`, `deckVersion`, `price`, `changes`, `allowExport`, `sections`, `examSections`, `cards`, `cardCount`, `missedCount`, `dueCount`, `hardCount`, `updatedAt`.
+`id`, `ownerId`, `name`, `subject`, `author`, `description`, `deckVersion`, `price`, `changes`, `allowExport`, `sections`, `examSections`, `cards`, `cardCount`, `missedCount`, `dueCount`, `updatedAt`.
 
 For a guest it also returns `demo` with the unlocked and locked chapter and exam lists. For a guest, `cards` is filtered to the demo slice and each card is a prompt. For the owner, each card is the full stored object with the account's schedule fields overlaid.
 

@@ -30,10 +30,9 @@ Owners see full cards and management controls. Guests see prompts, locked folder
 
 ## Picker and dock
 
-- Each row shows a checkbox, the folder name, `studied / total`, a hard-card count, a progress bar, the due count, a **Study** button and, for owners, **Manage**.
-- Switches filter the whole path: **Shuffle** and **Hard cards only**.
+- Each row shows a checkbox, the folder name, `studied / total`, a progress bar, the due count, a **Study** button and, for owners, **Manage**.
 - **Select all** toggles every group on the path.
-- The dock stays fixed at the bottom. It shows `n cards selected` and a **Start studying** button, and it is disabled until a selection survives the hard filter.
+- The dock stays fixed at the bottom. It shows `n cards selected` and a **Start studying** button, and it is disabled until a folder is selected.
 - A spring-bob on the dock follows sheet scroll velocity, and it is skipped when motion is reduced.
 
 ## Owner and guest

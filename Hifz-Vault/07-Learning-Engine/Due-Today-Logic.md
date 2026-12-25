@@ -22,22 +22,22 @@ The home screen, deck rows and folder buttons all show the same derived counts. 
 `buildQueue(cards, options)` in `learning.js` splits the session into three groups:
 
 1. **Due and lapsed**: `due <= now`. Sorted oldest due first.
-2. **Scheduled**: not due, but with `lastAt` or `reps`. Shuffled when the shuffle preference is on.
-3. **New**: no due date, no `lastAt`, no `reps`. Shuffled, then cut to the new limit.
+2. **Scheduled**: not due, but with `lastAt` or `reps`.
+3. **New**: no due date, no `lastAt`, no `reps`. Cut to the new limit.
 
 Rules that follow from the code:
 
 - The new limit is 10 by default. It is 0 when the due group reaches the backlog threshold of 50.
-- Shuffling only mixes cards inside a group. A due card always precedes a scheduled card, and both precede a new card.
+- A due card always precedes a scheduled card, and both precede a new card.
 - `interleave()` tries to avoid two cards in a row with the same concept (`conceptId` or `section`) and the same authored difficulty.
-- `orderStudyCards()` in `app.js` calls the queue with `newLimit: newLimit || 10`, `backlogThreshold: 50`, and the shuffle preference.
+- `orderStudyCards()` in `app.js` calls the queue with `newLimit: newLimit || 10` and `backlogThreshold: 50`.
 
 Two entry points use the rule differently:
 
 - The home "Review due" session fetches `GET /api/study-due` across every deck the account can open. It gets prompts only, then calls `orderStudyCards(cards)` with no limit, so it studies at most 10 new cards.
 - A deck session fetches `GET /api/decks/:id/study` and calls `orderStudyCards(cards, cards.length)`. The 10-new cap does not bite because the learner chose the deck, but the 50-due backlog still suppresses new cards.
 
-Due-only and hard-only sessions filter before ordering. "Hard" is the authored card difficulty, not the FSRS memory difficulty.
+Due-only sessions filter before ordering.
 
 ## Requeue on a miss
 

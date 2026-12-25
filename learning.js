@@ -209,11 +209,10 @@
     const requestedNewLimit = Math.max(0, Math.floor(finite(opts.newLimit, 10)));
     const backlogThreshold = Math.max(1, Math.floor(finite(opts.backlogThreshold, 50)));
     const newLimit = due.length >= backlogThreshold ? 0 : requestedNewLimit;
-    const mix = typeof opts.shuffle === 'function' ? opts.shuffle : (items) => items;
 
     return interleave(due)
-      .concat(interleave(mix(other.slice())))
-      .concat(interleave(mix(fresh.slice())).slice(0, newLimit));
+      .concat(interleave(other.slice()))
+      .concat(interleave(fresh.slice()).slice(0, newLimit));
   }
 
   return {

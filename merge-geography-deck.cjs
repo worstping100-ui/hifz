@@ -18,6 +18,7 @@ const mdFile = 'C:\\Users\\LONGO\\Downloads\\geography-flashcards.md';
 
 const TITLE = 'جغرافية البيئة';
 const SUBJECT = 'الجغرافيا';
+const TRACK = 'literary';
 const OWNER_EMAIL = 'hifzflashcards@gmail.com';
 
 const db = JSON.parse(fs.readFileSync(dbFile, 'utf8'));
@@ -141,6 +142,7 @@ let deck = db.decks.find((d) => d.title === TITLE && d.ownerId === owner.id);
 if (deck) {
   deck.cards = cards;
   deck.sections = sections;
+  deck.track = TRACK;
   deck.updatedAt = now;
 } else {
   deck = {
@@ -149,6 +151,7 @@ if (deck) {
     sharedWith: [],
     title: TITLE,
     subject: SUBJECT,
+    track: TRACK,
     author: OWNER_EMAIL,
     description: 'بطاقات مراجعة لمقرر جغرافية البيئة — خمسة فصول: مفهوم البيئة وأهميتها، وخصائص البيئة، والتجمعات السكانية ومشكلاتها، والتلوث البيئي، وحماية البيئة والتنمية المستدامة.',
     deckVersion: 1,
@@ -176,6 +179,7 @@ const out = {
   version: 1,
   title: deck.title,
   subject: deck.subject,
+  track: deck.track,
   author: deck.author,
   description: deck.description,
   deckVersion: deck.deckVersion,

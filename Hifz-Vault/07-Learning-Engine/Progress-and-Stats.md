@@ -26,7 +26,7 @@ The study summary also lists every missed card with its answer, a miss pill and 
 
 ## Server counters
 
-`deckForClient()` returns `missedCount`, `dueCount` and `hardCount`. `streakForClient()` returns the streak count, available freezes, the past week, and history (`days`, `frozen`, `activity` per day, `longest` run). The client recomputes deck counts from the card fields it receives (`fromServer()`), so displayed numbers follow the cards, not a stale cached count.
+`deckForClient()` returns `missedCount` and `dueCount`. `streakForClient()` returns the streak count, available freezes, the past week, and history (`days`, `frozen`, `activity` per day, `longest` run). The client recomputes deck counts from the card fields it receives (`fromServer()`), so displayed numbers follow the cards, not a stale cached count.
 
 ## No charts
 

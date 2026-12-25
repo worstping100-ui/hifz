@@ -11,7 +11,7 @@ Let a visitor with no account see every deck, study a small real slice (first tw
 - All decks visible to guests, including locked ones with name, count and hint.
 - Study limited to the first two chapters in `deckSectionList()` order and the newest past exam. Unlock fewer when a deck has fewer.
 - No locked card prompt, answer, choice, pair, or list item in any guest response.
-- Guest due, study, shuffle and study-all use only unlocked cards.
+- Guest due, study and study-all use only unlocked cards.
 - Local guest progress (due dates, intervals, reps, misses) and streak days.
 - Merge into a new or existing account without duplicate rows or lost progress.
 - Rate-limited guest content endpoints. Import off. Backup and export limited to guest data.

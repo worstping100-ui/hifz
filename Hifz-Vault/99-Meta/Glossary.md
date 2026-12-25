@@ -59,7 +59,7 @@ Meanings follow the implementation, not generic flashcard vocabulary.
 | **`persist()`** | Atomic whole-file write through `db.json.tmp` and rename | [[ADR-0002-Node-Server-with-JSON-File-Storage]] |
 | **`cleanDeck()`** | Normalisation gate for every deck PUT: 5,000 card cap, type fallback, key regex, field length caps | [[Decks-and-Cards-Model]] |
 | **`cardPrompt()`** | Question-only projection sent to non-owners and guests | [[Data-Protection]] |
-| **`deckForClient()`** | Full cards for the owner, prompts for everyone else, plus card, due, missed and hard counts | [[Endpoints]] |
+| **`deckForClient()`** | Full cards for the owner, prompts for everyone else, plus card, due and missed counts | [[Endpoints]] |
 | **Stored arrays** | `users`, `decks`, `shares`, `progress`, `reviews`. The current server initialises four of the five and leaves `shares` untouched | [[Schema-Overview]] |
 | **`shares`** | Legacy array from earlier sharing builds (4 rows in the local snapshot). There is no live share route | [[Shares]] |
 | **`flashcards.v2`** | localStorage key holding `{prefs, cache}`: settings plus deck names and counts, never card text | [[State-Management]] |

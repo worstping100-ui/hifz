@@ -76,7 +76,7 @@ or no scale at all.
 | Recipe | Actions / controls | Motion |
 |---|---|---|
 | `tap` | fallback for any unclassified button, link, `[role=button]` | Border brightens, `scale(.985)` for 90ms, returns over 160ms. No flash, no ripple. |
-| `surface` | `open-deck`, `open-manage`, `pick`, `pick-row`, `pick-path`, `pick-opt`, `manage-more`, `streak` | `scale(.995)`, hairline brightens, content nudges 1px in reading direction. |
+| `surface` | `open-deck`, `open-manage`, `pick`, `pick-row`, `pick-path`, `manage-more`, `streak` | `scale(.995)`, hairline brightens, content nudges 1px in reading direction. |
 | `expand` | `toggle-folder`, `manage-scope`, `summary`, `.folder-toggle` | Chevron rotates 180°, header compresses to .995, 160ms. Content visibility is the app's job. |
 | `add` | `new-deck`, `new-folder`, `new-exam-folder`, `add-card` | Plus rotates 90°, border traces once around the control, 220ms. |
 | `save` | submit buttons in dialogs/forms | Gold fill sweeps from inline-start to inline-end, 260ms; small check appears at inline-end on success. |
@@ -84,7 +84,7 @@ or no scale at all.
 | `share` | `share` | Link icon nudges, border traces inline-end, 200ms. |
 | `delete` | `delete-deck`, `delete-card`, `delete-folder`, `delete-exam-folder`, `manage-bulk-delete`, `stop-sharing`, `sign-out`, `card-img-remove` | Compress to .96, red edge draws at inline-start, 200ms; a 2px shake follows only after the click proceeds. |
 | `nav` | `.mobile-nav button`, `.desktop-nav button`, rail buttons, `exit-study`, `manage-back` | Glyph glides 2px in the travel direction; active underline scales in; back moves opposite. No scale. |
-| `toggle` | `set-theme`, `set-lang`, `toggle-shuffle`, `[role=switch]`, `[aria-pressed]`, `[aria-checked]`, checkbox, radio, `.seg-btn` | Indicator/thumb motion is left to the app; one 120ms icon pulse and label brighten. No scale. |
+| `toggle` | `set-theme`, `set-lang`, `[role=switch]`, `[aria-pressed]`, `[aria-checked]`, checkbox, radio, `.seg-btn` | Indicator/thumb motion is left to the app; one 120ms icon pulse and label brighten. No scale. |
 | `grade` | `grade`, `mcq-correct`, `tf-answer`, `match-check`, `match-left`, `match-right` | Correct: gold edge at top plus a check. Wrong: 2px horizontal nudge. No red alarm. |
 | `next` | `next`, `retry-missed`, `restart-deck`, `study-all-due`, `pick-start`, `pick-select-all` | Arrow or play glyph glides 3px forward, border brightens, 160ms. |
 | `edit` | `edit-card`, `edit-deck` | Pencil tilts -6° and settles; underline draws, 200ms. |
@@ -186,8 +186,8 @@ patterns stay inline in `feedback.js` next to the recipe calls.
   `reveal`, `lock`, `close`, `remove`.
 - `ACTION_RECIPES` covers every `data-action` in `app.js` and `index.html`.
   `close-*` resolves to `close`, `study-*` to `surface`, and nav-container
-  buttons to `nav`. Checkboxes and radios win over their data action, so
-  `data-action="pick-opt"` on a checkbox still uses `toggle`.
+  buttons to `nav`. Checkboxes and radios win over their data action, so a
+  checkbox still uses `toggle`.
 - A real pointer press moves immediately; touch sound and haptics wait for the
   click so scrolling a deck list never ticks. Label plus input clicks for the
   same checkbox are deduplicated inside 80ms.

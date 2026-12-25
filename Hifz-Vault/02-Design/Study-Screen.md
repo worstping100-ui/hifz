@@ -13,7 +13,7 @@ Answers appear only after the student commits, and true/false, multiple choice a
 `viewStudy()` in `app.js`, styled by `styles.css` and `apple.css`:
 
 - **Top line**: exit with a direction-aware arrow, `card n / total`, a `mm:ss` session timer, and a star button back to Home.
-- **Meta line**: card type, `List · name N` for list cards, `Level n/5`, the folder name, and a scope suffix: `· due only`, `· hard only`, `· exam` or both.
+- **Meta line**: card type, `List · name N` for list cards, `Level n/5`, the folder name, and a scope suffix: `· due only` or `· exam`.
 - **Progress**: one small star per unique card when the session has 24 cards or fewer, each lit or dimmed by result. Longer sessions get a slim progress bar.
 - **Flip scene**: a front face with the prompt and input, and a back face with the answer, revealed by the flip.
 

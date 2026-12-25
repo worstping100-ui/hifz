@@ -3,6 +3,7 @@
   "version": 1,
   "title": "جغرافية البيئة",
   "subject": "الجغرافيا",
+  "track": "literary",
   "author": "hifzflashcards@gmail.com",
   "description": "بطاقات مراجعة لمقرر جغرافية البيئة — خمسة فصول: مفهوم البيئة وأهميتها، وخصائص البيئة، والتجمعات السكانية ومشكلاتها، والتلوث البيئي، وحماية البيئة والتنمية المستدامة.",
   "deckVersion": 1,
@@ -18,7 +19,7 @@
   ],
   "examSections": [],
   "cardCount": 187,
-  "exportedAt": "2026-12-22T01:40:30.141Z",
+  "exportedAt": "2026-12-25T15:12:12.534Z",
   "cards": [
     {
       "key": "636315dc84a215d7d9e12eaf08e4da78",

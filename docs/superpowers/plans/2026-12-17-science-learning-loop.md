@@ -45,7 +45,7 @@
 - [ ] **Step 2: Run tests and confirm failure**
   Run `node --test learning.test.js`; expect module-not-found failure.
 - [ ] **Step 3: Implement `learning.js`**
-  Use UMD export (`module.exports` and `window.HifzLearning`), exact FSRS-6 equations/defaults from the design report, and deterministic queue sorting with optional shuffle injection.
+  Use UMD export (`module.exports` and `window.HifzLearning`), exact FSRS-6 equations/defaults from the design report, and deterministic queue sorting.
 - [ ] **Step 4: Run tests and confirm pass**
   Run `node --test learning.test.js`; expect all scheduler and queue tests green.
 
