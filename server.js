@@ -1535,7 +1535,9 @@ const server = http.createServer((req, res) => {
 
   handle(req, res, url).catch((err) => {
     if (res.headersSent) return;
-    fail(res, err.status || 500, err.message || 'Server error');
+    const status = err && err.status ? err.status : 500;
+    const safeMessage = status >= 500 ? 'Server error' : 'Bad request';
+    fail(res, status, safeMessage);
   });
 });
 
