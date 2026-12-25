@@ -21,6 +21,14 @@
       .replace(/'/g, '&#39;');
   }
 
+  /** Allow only local upload paths and http(s) URLs as card images. */
+  function safeImageUrl(value) {
+    const url = String(value == null ? '' : value).trim();
+    if (/^\/uploads\/[\w-]+\.(?:png|jpe?g|gif|webp|svg)$/i.test(url)) return url;
+    if (/^https?:\/\/[^\s"'<>]+$/i.test(url)) return url;
+    return '';
+  }
+
   // Card text can be Arabic, English, or mixed. Tag each answer by its own
   // script so the shared sans stack reads Arabic and Latin text, and
   // English keeps LTR punctuation on a right-to-left page.
@@ -759,7 +767,7 @@
     "How many must they name?": "كم عدد ما يجب أن يذكروه؟",
     "blank = all of them": "فارغ = كلها",
     "all": "الكل",
-    "Accepted alternatives go on the same line: mitochondria | mitochondrion": "البدائل المقبولة في نفس السطر: mitochondria | mitochondrion",
+    "Accepted alternatives go on the same line:": "البدائل المقبولة في نفس السطر:",
     "Difficulty": "الصعوبة",
     "Statement": "العبارة",
     "e.g. Mitochondria are the site of protein synthesis.": "مثال: الميتوكوندريا موقع تصنيع البروتين.",
@@ -1115,9 +1123,6 @@
   function localizeStatic() {
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       el.textContent = t(el.getAttribute('data-i18n'));
-    });
-    document.querySelectorAll('[data-i18n-html]').forEach((el) => {
-      el.innerHTML = t(el.getAttribute('data-i18n-html'));
     });
     document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
       el.placeholder = t(el.getAttribute('data-i18n-placeholder'));
@@ -1837,7 +1842,7 @@
     };
     if (src.explanationSource === 'ai') card.explanationSource = 'ai';
 
-    const img = String(src.img != null ? src.img : '').trim();
+    const img = safeImageUrl(src.img);
     if (img) card.img = img;
 
     const section = cleanSectionName(src.section);
@@ -5220,7 +5225,7 @@
     const wrap = $('#card-img-preview');
     let img = $('#card-img-el');
     const removeBtn = $('#card-img-remove');
-    const url = cardEditor.img || '';
+    const url = safeImageUrl(cardEditor.img);
     if (url) {
       if (!img) {
         img = document.createElement('img');
@@ -5228,7 +5233,7 @@
         img.alt = '';
         wrap.prepend(img);
       }
-      img.src = url;
+      img.src = encodeURI(url);
       wrap.hidden = false;
       removeBtn.hidden = false;
     } else {
@@ -6322,8 +6327,8 @@
 
       case 'card-img-url': {
         const input = $('#card-img-url-input');
-        const url = (input.value || '').trim();
-        if (url && /^https?:\/\//i.test(url)) {
+        const url = safeImageUrl(input.value);
+        if (url) {
           cardEditor.img = url;
           paintCardImage();
           input.value = '';

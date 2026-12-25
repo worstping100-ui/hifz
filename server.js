@@ -1535,7 +1535,10 @@ const server = http.createServer((req, res) => {
 
   handle(req, res, url).catch((err) => {
     if (res.headersSent) return;
-    fail(res, err.status || 500, err.message || 'Server error');
+    if (err && err.status === 400) return fail(res, 400, 'Invalid JSON');
+    if (err && err.status === 413) return fail(res, 413, 'Payload too large');
+    console.error(err);
+    fail(res, 500, 'Server error');
   });
 });
 
