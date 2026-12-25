@@ -19,5 +19,8 @@
     "@astryxdesign/core": "^0.7.27",
     "@astryxdesign/theme-neutral": "^0.7.27",
     "@stylexjs/stylex": "^0.19.2"
+  },
+  "overrides": {
+    "domutils": "4.1.2"
   }
 }
