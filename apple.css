@@ -29,7 +29,7 @@ button, [role="button"] { -webkit-user-select: none; user-select: none; }
 .app {
   max-width: 720px;
   margin-inline: auto;
-  padding: 0 20px 120px;
+  padding: 0 max(20px, env(safe-area-inset-right, 0px)) calc(120px + env(safe-area-inset-bottom, 0px)) max(20px, env(safe-area-inset-left, 0px));
 }
 .wrap { padding-bottom: 0; }
 
@@ -54,7 +54,7 @@ button, [role="button"] { -webkit-user-select: none; user-select: none; }
   width: 100%;
   max-width: 720px;
   margin-inline: auto;
-  padding: 8px 12px;
+  padding: calc(8px + env(safe-area-inset-top, 0px)) max(12px, env(safe-area-inset-right, 0px)) 8px max(12px, env(safe-area-inset-left, 0px));
 }
 .topbar-inner .topbar-account { justify-self: start; }
 .topbar-inner .topbar-review { justify-self: end; }
@@ -1181,9 +1181,9 @@ html[dir="rtl"] .choice-option:has(.choice-text[dir="rtl"]) { flex-direction: ro
 }
 
 @media (min-width: 701px) {
-  .app { padding-bottom: 90px; }
+  .app { padding-bottom: calc(90px + env(safe-area-inset-bottom, 0px)); }
   .page-head { padding-top: 34px; }
-  .topbar-inner { max-width: none; padding-inline: 7px; }
+  .topbar-inner { max-width: none; padding-left: max(7px, env(safe-area-inset-left, 0px)); padding-right: max(7px, env(safe-area-inset-right, 0px)); }
   .deck-sheet-inner { width: min(660px, calc(100% - 48px)); }
 }
 @media (max-width: 560px) {
@@ -1196,7 +1196,7 @@ html[dir="rtl"] .choice-option:has(.choice-text[dir="rtl"]) { flex-direction: ro
   .star-rules { grid-template-columns: 1fr; gap: 10px; }
   .stage-title { font-size: 1.35rem; }
   .deck-overview-stats { gap: 10px; }
-  .app { padding-inline: 16px; }
+  .app { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
   .page-head h1 { font-size: clamp(2.2rem, 11vw, 2.9rem); }
 }
 @media (max-width: 360px) {
@@ -1469,7 +1469,7 @@ body:has(.apple-home) .app {
   width: 100%;
   max-width: 600px;
   margin: 0 auto;
-  padding: 32px 20px 96px;
+  padding: 32px max(20px, env(safe-area-inset-right, 0px)) calc(96px + env(safe-area-inset-bottom, 0px)) max(20px, env(safe-area-inset-left, 0px));
 }
 body:has(.apple-home) .footer { display: none; }
 .apple-home {
