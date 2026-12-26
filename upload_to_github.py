@@ -26,6 +26,8 @@ def git_push():
         if result.returncode != 0 and "nothing to commit" not in result.stderr.lower():
             # Commit failed (maybe nothing to commit), that's ok
             pass
+        # Integrate remote changes before pushing
+        subprocess.run(["git", "pull", "--rebase"], cwd=cwd, check=True, capture_output=True)
         # Push
         subprocess.run(["git", "push"], cwd=cwd, check=True, capture_output=True)
         messagebox.showinfo("Success", "Files uploaded to GitHub!")
