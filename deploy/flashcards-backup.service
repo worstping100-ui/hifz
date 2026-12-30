@@ -1,0 +1,13 @@
+[Unit]
+Description=Back up flashcards data
+After=flashcards.service
+
+[Service]
+Type=oneshot
+Environment=DATA_DIR=/var/lib/flashcards
+Environment=BACKUP_DIR=/var/backups/flashcards
+Environment=KEEP_DAYS=14
+ExecStart=/opt/flashcards/deploy/backup.sh
+UMask=0077
+Nice=10
+IOSchedulingClass=idle

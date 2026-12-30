@@ -1,0 +1,598 @@
+/* Hifz interactive feedback — action-specific motion.
+ *
+ * Loaded after styles.css. A press moves the way its action behaves, while one
+ * set of tokens keeps every recipe on the same rhythm. Only the individual
+ * transform properties (scale, translate, rotate) are animated, so app
+ * transforms such as card flips and chevrons are never overwritten.
+ */
+
+:root {
+  --fx-accent: var(--gold, #ffc96b);
+  --fx-danger: var(--bad, #ff7a59);
+  /* aliases to the shared motion tokens in styles.css */
+  --fx-fast: var(--dur-1, 90ms);
+  --fx-base: var(--dur-2, 160ms);
+  --fx-slow: var(--dur-3, 220ms);
+  --fx-ease: var(--ease-out, cubic-bezier(.22, .61, .36, 1));
+  --fx-press: .985;
+  --fx-nudge: 2px;
+  --fx-ring: color-mix(in srgb, var(--fx-accent) 55%, transparent);
+  --fx-ring-soft: color-mix(in srgb, var(--fx-accent) 22%, transparent);
+  --fx-danger-soft: color-mix(in srgb, var(--fx-danger) 18%, transparent);
+}
+
+/* ----------------------------------------------------------- recipes */
+
+.fx-run-tap {
+  animation: fx-tap var(--fx-base) var(--fx-ease);
+}
+
+@keyframes fx-tap {
+  0%, 35% { scale: var(--fx-press); }
+  100% { scale: 1; }
+}
+
+.fx-run-surface {
+  animation: fx-surface var(--fx-slow) var(--fx-ease);
+}
+
+@keyframes fx-surface {
+  0%, 45% { scale: .99; filter: brightness(1.07); }
+  100% { scale: 1; filter: brightness(1); }
+}
+
+.fx-run-expand {
+  animation: fx-expand var(--fx-slow) var(--fx-ease);
+}
+
+@keyframes fx-expand {
+  0% { scale: .995; }
+  55% { scale: 1.002; }
+  100% { scale: 1; }
+}
+
+.fx-run-expand .folder-chevron {
+  rotate: 180deg;
+  transition: rotate var(--fx-slow) var(--fx-ease);
+}
+
+.fx-run-add {
+  animation: fx-add var(--fx-slow) var(--fx-ease);
+}
+
+@keyframes fx-add {
+  0% { box-shadow: 0 0 0 0 var(--fx-ring-soft); scale: 1; }
+  45% { box-shadow: 0 0 0 3px var(--fx-ring-soft); scale: 1.012; }
+  100% { box-shadow: 0 0 0 0 transparent; scale: 1; }
+}
+
+.fx-run-save.fx-run-save {
+  background-image: linear-gradient(100deg, transparent 40%, rgb(255 255 255 / .34) 50%, transparent 60%);
+  background-size: 250% 100%;
+  background-repeat: no-repeat;
+  animation: fx-save var(--dur-4, 300ms) var(--fx-ease);
+}
+
+@keyframes fx-save {
+  0% { background-position: 150% 0; scale: .99; }
+  60% { scale: 1; }
+  100% { background-position: -150% 0; scale: 1; }
+}
+
+html[dir="rtl"] .fx-run-save {
+  animation-name: fx-save-rtl;
+}
+
+@keyframes fx-save-rtl {
+  0% { background-position: -150% 0; scale: .99; }
+  60% { scale: 1; }
+  100% { background-position: 150% 0; scale: 1; }
+}
+
+.fx-run-copy {
+  animation: fx-copy var(--fx-slow) var(--fx-ease);
+}
+
+@keyframes fx-copy {
+  0% { translate: 0 0; }
+  40% { translate: var(--fx-nudge) 0; }
+  100% { translate: 0 0; }
+}
+
+html[dir="rtl"] .fx-run-copy {
+  animation-name: fx-copy-rtl;
+}
+
+@keyframes fx-copy-rtl {
+  0% { translate: 0 0; }
+  40% { translate: calc(var(--fx-nudge) * -1) 0; }
+  100% { translate: 0 0; }
+}
+
+.fx-run-share {
+  animation: fx-share var(--fx-slow) var(--fx-ease);
+}
+
+@keyframes fx-share {
+  0% { box-shadow: inset 0 0 0 1px var(--fx-ring); scale: .995; }
+  100% { box-shadow: inset 0 0 0 1px transparent; scale: 1; }
+}
+
+.fx-run-delete {
+  animation: fx-delete var(--dur-4, 300ms) var(--fx-ease);
+}
+
+@keyframes fx-delete {
+  0% {
+    scale: .96;
+    translate: 0 0;
+    box-shadow: inset 0 0 0 999px var(--fx-danger-soft);
+  }
+  30% { scale: .96; translate: 0 0; }
+  40% { translate: -2px 0; }
+  50% { translate: 2px 0; }
+  60% { translate: -2px 0; }
+  70% { translate: 2px 0; }
+  100% {
+    scale: 1;
+    translate: 0 0;
+    box-shadow: inset 0 0 0 999px transparent;
+  }
+}
+
+.fx-run-nav {
+  animation: fx-nav var(--fx-fast) var(--fx-ease);
+}
+
+/* Navigations repeat often, so the tab acknowledges without shifting. */
+@keyframes fx-nav {
+  0% { opacity: .82; }
+  100% { opacity: 1; }
+}
+
+.fx-run-toggle {
+  animation: fx-toggle var(--fx-fast) var(--fx-ease);
+}
+
+@keyframes fx-toggle {
+  0% { filter: brightness(1); }
+  45% { filter: brightness(1.14); }
+  100% { filter: brightness(1); }
+}
+
+.fx-run-grade {
+  animation: fx-grade var(--fx-base) var(--fx-ease);
+}
+
+@keyframes fx-grade {
+  0% { box-shadow: inset 0 2px 0 var(--fx-accent); scale: .995; }
+  60% { scale: 1.005; }
+  100% { box-shadow: inset 0 2px 0 transparent; scale: 1; }
+}
+
+.fx-run-grade[data-known="0"],
+.btn-miss.fx-run-grade {
+  animation-name: fx-grade-miss;
+}
+
+@keyframes fx-grade-miss {
+  30% { translate: -2px 0; }
+  60% { translate: 2px 0; }
+  100% { translate: 0 0; }
+}
+
+.fx-run-next {
+  animation: fx-next var(--fx-base) var(--fx-ease);
+}
+
+@keyframes fx-next {
+  0% { translate: 0 0; box-shadow: inset 0 0 0 1px transparent; }
+  40% { translate: 3px 0; box-shadow: inset 0 0 0 1px var(--fx-ring); }
+  100% { translate: 0 0; box-shadow: inset 0 0 0 1px transparent; }
+}
+
+html[dir="rtl"] .fx-run-next {
+  animation-name: fx-next-rtl;
+}
+
+@keyframes fx-next-rtl {
+  0% { translate: 0 0; box-shadow: inset 0 0 0 1px transparent; }
+  40% { translate: -3px 0; box-shadow: inset 0 0 0 1px var(--fx-ring); }
+  100% { translate: 0 0; box-shadow: inset 0 0 0 1px transparent; }
+}
+
+.fx-run-edit {
+  animation: fx-edit var(--fx-slow) var(--fx-ease);
+}
+
+@keyframes fx-edit {
+  0% { box-shadow: inset 0 -1px 0 var(--fx-accent); }
+  55% { box-shadow: inset 0 -2px 0 var(--fx-ring); }
+  100% { box-shadow: inset 0 -3px 0 transparent; }
+}
+
+.fx-run-clear {
+  animation: fx-clear var(--fx-base) var(--fx-ease);
+}
+
+@keyframes fx-clear {
+  0% { opacity: 1; scale: 1; }
+  45% { opacity: .88; scale: .995; }
+  100% { opacity: 1; scale: 1; }
+}
+
+.fx-run-auth {
+  animation: fx-auth var(--fx-slow) var(--fx-ease);
+}
+
+@keyframes fx-auth {
+  0% { box-shadow: inset 0 2px 0 var(--fx-accent); }
+  100% { box-shadow: inset 0 2px 0 transparent; }
+}
+
+.fx-run-reveal.fx-run-reveal {
+  background-image: linear-gradient(to bottom, transparent, var(--fx-ring-soft), transparent);
+  background-repeat: no-repeat;
+  background-size: 100% 220%;
+  animation: fx-reveal var(--fx-slow) var(--fx-ease);
+}
+
+@keyframes fx-reveal {
+  0% { background-position: 0 -120%; }
+  100% { background-position: 0 220%; }
+}
+
+.fx-run-lock {
+  animation: fx-lock var(--fx-base) var(--fx-ease);
+}
+
+@keyframes fx-lock {
+  0% { translate: 0 0; box-shadow: inset 0 0 0 1px transparent; }
+  45% { translate: var(--fx-nudge) 0; box-shadow: inset 0 0 0 1px var(--fx-ring-soft); }
+  100% { translate: 0 0; box-shadow: inset 0 0 0 1px transparent; }
+}
+
+.fx-run-close {
+  animation: fx-close var(--fx-base) var(--fx-ease);
+}
+
+@keyframes fx-close {
+  0% { scale: .96; opacity: .9; }
+  100% { scale: 1; opacity: 1; }
+}
+
+.fx-run-remove {
+  animation: fx-remove var(--fx-base) var(--fx-ease);
+}
+
+@keyframes fx-remove {
+  0% { scale: .98; opacity: .85; }
+  100% { scale: 1; opacity: 1; }
+}
+
+/* ------------------------------- study and picker arrival motion */
+
+/* The study view and the deck picker re-render on click, so the pressed button
+ * is gone before its own animation can finish. These recipes play on the new
+ * node instead, and carry no sound or haptics. */
+
+.fx-arrive-next {
+  animation: fx-arrive-next var(--dur-4, 300ms) var(--fx-ease);
+}
+
+@keyframes fx-arrive-next {
+  0% { opacity: 0; translate: 14px 0; }
+  55% { opacity: 1; }
+  100% { opacity: 1; translate: 0 0; }
+}
+
+html[dir="rtl"] .fx-arrive-next {
+  animation-name: fx-arrive-next-rtl;
+}
+
+@keyframes fx-arrive-next-rtl {
+  0% { opacity: 0; translate: -14px 0; }
+  55% { opacity: 1; }
+  100% { opacity: 1; translate: 0 0; }
+}
+
+.fx-arrive-reveal .flip-face.back {
+  animation: fx-answer-in var(--dur-5, 420ms) var(--fx-ease) both;
+}
+
+@keyframes fx-answer-in {
+  0% { opacity: 0; translate: 0 8px; }
+  45% { opacity: 1; }
+  100% { opacity: 1; translate: 0 0; }
+}
+
+.fx-fill-step {
+  transform-origin: left center;
+  animation: fx-fill-step var(--dur-4, 300ms) var(--fx-ease);
+}
+
+html[dir="rtl"] .fx-fill-step {
+  transform-origin: right center;
+}
+
+@keyframes fx-fill-step {
+  0% { transform: scaleX(.9); }
+  100% { transform: scaleX(1); }
+}
+
+/* Chapters <-> final exams: content arrives from the reading direction. */
+.deck-view.fx-swap-fwd { --fx-shift: 12px; --fx-wash-from: 160%; --fx-wash-to: -160%; }
+.deck-view.fx-swap-back { --fx-shift: -12px; --fx-wash-from: -160%; --fx-wash-to: 160%; }
+html[dir="rtl"] .deck-view.fx-swap-fwd { --fx-shift: -12px; --fx-wash-from: -160%; --fx-wash-to: 160%; }
+html[dir="rtl"] .deck-view.fx-swap-back { --fx-shift: 12px; --fx-wash-from: 160%; --fx-wash-to: -160%; }
+
+.deck-view[class*="fx-swap-"] :is(.pick-toolbar, .pick-list, .pick-empty, .demo-lock-list) {
+  animation: fx-swap-in var(--dur-4, 300ms) var(--fx-ease) both;
+}
+
+@keyframes fx-swap-in {
+  0% { opacity: 0; translate: var(--fx-shift) 0; }
+  60% { opacity: 1; }
+  100% { opacity: 1; translate: 0 0; }
+}
+
+.deck-view[class*="fx-swap-"] .pick-path.on {
+  background-image: linear-gradient(100deg, transparent 38%, var(--fx-ring-soft) 50%, transparent 62%);
+  background-size: 260% 100%;
+  background-repeat: no-repeat;
+  animation: fx-tab-wash var(--dur-4, 300ms) var(--fx-ease);
+}
+
+@keyframes fx-tab-wash {
+  0% { background-position: var(--fx-wash-from) 0; }
+  100% { background-position: var(--fx-wash-to) 0; }
+}
+
+/* ------------------------------- sign-in modal backdrop blur */
+
+/* When a dialog is open with showModal(), fade the page and expand the panel.
+   The full-viewport blur is limited to fine-pointer desktops; low-end phones
+   skip it to keep dialog open smooth. */
+dialog[open]::backdrop {
+  background: rgba(0, 0, 0, .4);
+}
+@media (min-width: 701px) and (pointer: fine) {
+  dialog[open]::backdrop { backdrop-filter: blur(6px); }
+}
+
+dialog[open] {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, .25);
+  animation: dialog-in var(--dur-2) var(--ease-out);
+}
+@keyframes dialog-in {
+  from { opacity: 0; scale: .975; }
+  to { opacity: 1; scale: 1; }
+}
+
+/* Keep the body scroll-locked when the dialog is open */
+body[aria-modal="true"] {
+  overflow: hidden;
+}
+
+/* ---------------------------------------------------- state marks */
+
+.fx-done {
+  box-shadow:
+    inset 0 0 0 1px var(--fx-ring),
+    0 0 0 2px var(--fx-ring-soft) !important;
+}
+
+.fx-error {
+  box-shadow:
+    inset 0 0 0 1px var(--fx-danger),
+    0 0 0 2px var(--fx-danger-soft) !important;
+}
+
+.fx-has-check {
+  position: relative;
+}
+
+.fx-check {
+  position: absolute;
+  inset-block-start: -7px;
+  inset-inline-end: -5px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 14px;
+  height: 14px;
+  border: 1px solid var(--fx-ring);
+  border-radius: 50%;
+  background: var(--surface, #111424);
+  color: var(--fx-accent);
+  pointer-events: none;
+  animation: fx-check var(--dur-check, 700ms) var(--fx-ease) forwards;
+}
+
+@keyframes fx-check {
+  0% { opacity: 0; translate: 0 6px; scale: .8; }
+  30% { opacity: 1; translate: 0 0; scale: 1; }
+  75% { opacity: 1; translate: 0 -4px; }
+  100% { opacity: 0; translate: 0 -10px; scale: .95; }
+}
+
+/* -------------------------------------------------------- hover */
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .fx-hover {
+    transition:
+      translate 120ms var(--fx-ease),
+      border-color 120ms ease,
+      background-color 120ms ease,
+      color 120ms ease !important;
+  }
+
+  .fx-hover:where(button, .btn, a[href], .seg-btn, [role="button"]):hover {
+    translate: 0 -1px;
+    border-color: color-mix(in srgb, var(--fx-accent) 45%, var(--border, transparent));
+  }
+
+  .fx-hover:where(.deck-row, .choice-option, .pick-row, .card, .pick-path, .pick-link):hover {
+    border-color: color-mix(in srgb, var(--fx-accent) 35%, var(--border, transparent));
+    background-color: color-mix(in srgb, var(--fx-accent) 5%, transparent);
+  }
+}
+
+/* ------------------------------------------------------ loading */
+
+.fx-loading {
+  cursor: progress;
+  pointer-events: none;
+}
+
+.fx-spinner {
+  display: inline-block;
+  flex: none;
+  width: 12px;
+  height: 12px;
+  margin-inline-start: 8px;
+  border: 2px solid currentColor;
+  border-inline-end-color: transparent;
+  border-radius: 50%;
+  animation: fx-spin .7s linear infinite;
+  vertical-align: -2px;
+}
+
+@keyframes fx-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ------------------------------------------------ header controls */
+
+.fx-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  min-height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.fx-icon-btn:hover {
+  color: var(--text);
+  background: var(--surface-2);
+}
+
+/* Icons crossfade with a slight blur instead of cutting to a new path. */
+.fx-icon-btn .fx-wave,
+.fx-icon-btn .fx-slash {
+  transition: opacity var(--fx-base) var(--fx-ease), filter var(--fx-base) var(--fx-ease);
+}
+.fx-icon-btn .fx-slash {
+  opacity: 0;
+  filter: blur(2px);
+}
+.fx-icon-btn.is-off {
+  opacity: .55;
+}
+.fx-icon-btn.is-off .fx-wave {
+  opacity: 0;
+  filter: blur(2px);
+}
+.fx-icon-btn.is-off .fx-slash {
+  opacity: 1;
+  filter: blur(0);
+}
+
+.fx-settings .fx-test-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+/* The app hides the whole topbar action row on phones; keep only feedback. */
+@media (max-width: 700px) {
+  .topbar > .topbar-actions {
+    display: flex !important;
+    gap: 2px;
+  }
+
+  .topbar > .topbar-actions > :not(.fx-icon-btn) {
+    display: none !important;
+  }
+
+  .fx-icon-btn {
+    width: 34px;
+    height: 34px;
+    min-height: 34px;
+  }
+}
+
+/* ---------------------------------------------------- focus ring */
+
+:where(button, a[href], [role="button"], [data-action]):focus-visible {
+  outline: 2px solid var(--fx-accent);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  .fx-icon-btn {
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
+  }
+}
+
+/* ------------------------------------------------ reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  dialog[open] { animation: none; }
+  .fx-icon-btn .fx-wave,
+  .fx-icon-btn .fx-slash { transition: none; }
+
+  [class*="fx-run-"] {
+    animation: none !important;
+  }
+
+  .fx-arrive-next,
+  .fx-arrive-reveal .flip-face.back,
+  .fx-fill-step,
+  .deck-view[class*="fx-swap-"] :is(.pick-toolbar, .pick-list, .pick-empty, .demo-lock-list),
+  .deck-view[class*="fx-swap-"] .pick-path.on {
+    animation: none !important;
+  }
+
+  .fx-run-expand .folder-chevron {
+    rotate: none;
+  }
+
+  .fx-check {
+    animation: none !important;
+    opacity: 1;
+    translate: none;
+    scale: none;
+  }
+
+  .fx-spinner {
+    animation: none !important;
+    border-inline-end-color: currentColor;
+    opacity: .7;
+  }
+
+  .fx-done {
+    box-shadow:
+      inset 0 0 0 1px var(--fx-ring),
+      0 0 0 2px var(--fx-ring-soft) !important;
+  }
+
+  .fx-error {
+    box-shadow:
+      inset 0 0 0 1px var(--fx-danger),
+      0 0 0 2px var(--fx-danger-soft) !important;
+  }
+}
